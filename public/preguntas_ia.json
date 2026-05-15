@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1000,
+    "texto": "El Teorema de Fourier afirma que cualquier señal periódica se puede descomponer en una suma de senos y cosenos.",
+    "respuesta": true,
+    "explicacion": "Es la base del análisis de señales; permite entender el comportamiento de la señal en el dominio de la frecuencia."
+  },
+  {
+    "id": 1001,
+    "texto": "Una señal analógica es discreta tanto en el tiempo como en su amplitud.",
+    "respuesta": false,
+    "explicacion": "La señal analógica es continua. La señal digital es la que es discreta."
+  },
+  {
+    "id": 1002,
+    "texto": "La velocidad de modulación (baudios) es siempre igual a la velocidad de transmisión (bps).",
+    "respuesta": false,
+    "explicacion": "Solo son iguales si se transmite 1 bit por cada símbolo (modulación binaria). Si hay más niveles, los bps son mayores que los baudios."
+  },
+  {
+    "id": 1003,
+    "texto": "En un canal ideal de 4 KHz de ancho de banda y 4 niveles de señal, la capacidad máxima es de 16 Kbps.",
+    "respuesta": true,
+    "explicacion": "Fórmula de Nyquist: C = 2 * W * log2(N) = 2 * 4000 * log2(4) = 8000 * 2 = 16.000 bps."
+  },
+  {
+    "id": 1004,
+    "texto": "El Teorema de Shannon se utiliza para calcular la capacidad de un canal en presencia de ruido.",
+    "respuesta": true,
+    "explicacion": "C = W * log2(1 + S/N). Define el límite teórico máximo de una línea real."
+  },
+  {
+    "id": 1005,
+    "texto": "Una relación Señal/Ruido de 20 dB equivale a que la señal es 100 veces más potente que el ruido.",
+    "respuesta": true,
+    "explicacion": "dB = 10 * log10(S/N). 20 = 10 * log10(S/N) -> 2 = log10(S/N) -> S/N = 10^2 = 100."
+  },
+  {
+    "id": 1006,
+    "texto": "La modulación QAM manipula tanto la amplitud como la fase de la portadora.",
+    "respuesta": true,
+    "explicacion": "QAM es la combinación de ASK y PSK para aumentar la eficiencia espectral."
+  },
+  {
+    "id": 1007,
+    "texto": "El proceso de digitalización PCM incluye las etapas de: filtrado, muestreo, cuantificación y codificación.",
+    "respuesta": true,
+    "explicacion": "Es el estándar para convertir voz analógica en digital (G.711)."
+  },
+  {
+    "id": 1008,
+    "texto": "El ruido de cuantificación se produce porque los valores de la señal analógica se redondean a niveles discretos.",
+    "respuesta": true,
+    "explicacion": "Es el error intrínseco de la conversión A/D al asignar un valor finito a una señal continua."
+  },
+  {
+    "id": 1009,
+    "texto": "Para capturar una señal de voz de hasta 4 KHz, Nyquist dice que debemos muestrear al menos a 8.000 muestras por segundo.",
+    "respuesta": true,
+    "explicacion": "La frecuencia de muestreo debe ser al menos el doble de la frecuencia máxima (fm = 2*AB)."
+  },
+  {
+    "id": 1010,
+    "texto": "Una red LAN cubre típicamente el área de una ciudad completa.",
+    "respuesta": false,
+    "explicacion": "Las redes que cubren ciudades son MAN (Metropolitan Area Network). Las LAN son locales (edificios)."
+  },
+  {
+    "id": 1011,
+    "texto": "En la conmutación de circuitos, los recursos del canal se reservan durante toda la comunicación.",
+    "respuesta": true,
+    "explicacion": "Es el método de la telefonía tradicional; garantiza el ancho de banda pero es poco eficiente para datos a ráfagas."
+  },
+  {
+    "id": 1012,
+    "texto": "La conmutación de paquetes utiliza la técnica de 'almacenamiento y reenvío' (Store & Forward).",
+    "respuesta": true,
+    "explicacion": "Los nodos (switches/routers) reciben el paquete completo antes de procesarlo y enviarlo al siguiente salto."
+  },
+  {
+    "id": 1013,
+    "texto": "Un datagrama en IP requiere una fase previa de establecimiento de conexión.",
+    "respuesta": false,
+    "explicacion": "Los datagramas son independientes y no requieren conexión previa (Best Effort)."
+  },
+  {
+    "id": 1014,
+    "texto": "El modelo OSI tiene 7 capas, mientras que el modelo TCP/IP se suele estructurar en 4 o 5.",
+    "respuesta": true,
+    "explicacion": "TCP/IP es un modelo práctico que colapsa las capas superiores de OSI (Sesión, Presentación, Aplicación) en una sola."
+  },
+  {
+    "id": 1015,
+    "texto": "La capa de Enlace de Datos (Nivel 2) se encarga de la detección y corrección de errores entre nodos adyacentes.",
+    "respuesta": true,
+    "explicacion": "Gestiona tramas y utiliza direcciones físicas (MAC)."
+  },
+  {
+    "id": 1016,
+    "texto": "El direccionamiento IP es una función de la capa de Transporte (Nivel 4).",
+    "respuesta": false,
+    "explicacion": "El direccionamiento IP y el encaminamiento son funciones de la Capa de Red (Nivel 3)."
+  },
+  {
+    "id": 1017,
+    "texto": "TCP es un protocolo orientado a conexión, mientras que UDP no lo es.",
+    "respuesta": true,
+    "explicacion": "TCP garantiza entrega y orden; UDP prioriza la velocidad sin confirmación de recepción."
+  },
+  {
+    "id": 1018,
+    "texto": "La capa de Presentación (Nivel 6) se ocupa del cifrado y la compresión de datos.",
+    "respuesta": true,
+    "explicacion": "Asegura que la información enviada por la capa de aplicación sea legible para el receptor."
+  },
+  {
+    "id": 1019,
+    "texto": "El estándar Ethernet original utilizaba un método de acceso llamado CSMA/CD.",
+    "respuesta": true,
+    "explicacion": "Carrier Sense Multiple Access with Collision Detection. Permite gestionar colisiones en medios compartidos."
+  },
+  {
+    "id": 1020,
+    "texto": "Un switch de red elimina los dominios de colisión.",
+    "respuesta": true,
+    "explicacion": "Cada puerto del switch es un dominio de colisión independiente, a diferencia de los hubs."
+  },
+  {
+    "id": 1021,
+    "texto": "La dirección MAC consta de 48 bits y es única para cada tarjeta de red.",
+    "respuesta": true,
+    "explicacion": "Se graba en el hardware por el fabricante (OUI + Serial)."
+  },
+  {
+    "id": 1022,
+    "texto": "El cable de par trenzado UTP de Categoría 6 permite velocidades de hasta 10 Gbps en distancias cortas.",
+    "respuesta": true,
+    "explicacion": "Aunque su estándar es 1 Gbps, Cat 6 puede soportar 10 Gbps hasta los 37-55 metros."
+  },
+  {
+    "id": 1023,
+    "texto": "El conector estándar para cables de red de cobre es el RJ11.",
+    "respuesta": false,
+    "explicacion": "El RJ11 es para telefonía. El estándar de red es el RJ45."
+  },
+  {
+    "id": 1024,
+    "texto": "Un cable STP es más resistente a interferencias electromagnéticas que un cable UTP.",
+    "respuesta": true,
+    "explicacion": "STP (Shielded Twisted Pair) incluye blindaje metálico."
+  },
+  {
+    "id": 1025,
+    "texto": "La fibra óptica multimodo (MM) es ideal para transmisiones a larga distancia (decenas de kilómetros).",
+    "respuesta": false,
+    "explicacion": "La MM se usa para distancias cortas (edificios) por la dispersión modal. Para largas distancias se usa Monomodo (SM)."
+  },
+  {
+    "id": 1026,
+    "texto": "La dispersión modal en la fibra óptica MM ensancha los pulsos de luz.",
+    "respuesta": true,
+    "explicacion": "Ocurre porque los diferentes rayos (modos) recorren caminos de distinta longitud."
+  },
+  {
+    "id": 1027,
+    "texto": "La fibra monomodo utiliza un núcleo mucho más estrecho que la multimodo (aprox. 9 micras).",
+    "respuesta": true,
+    "explicacion": "Esto obliga a la luz a viajar en un solo modo, eliminando la dispersión modal."
+  },
+  {
+    "id": 1028,
+    "texto": "La atenuación en la fibra óptica es mínima en la 'tercera ventana' (1550 nm).",
+    "respuesta": true,
+    "explicacion": "Es la ventana usada para cables submarinos y troncales de larga distancia."
+  },
+  {
+    "id": 1029,
+    "texto": "El ión hidroxilo (OH-) causa picos de absorción (atenuación) en ciertas longitudes de onda de la fibra.",
+    "respuesta": true,
+    "explicacion": "Son los llamados 'picos de agua' que se ven en las gráficas de atenuación."
+  },
+  {
+    "id": 1030,
+    "texto": "Un repetidor regenerativo en fibra óptica simplemente amplifica la señal analógica.",
+    "respuesta": false,
+    "explicacion": "Un regenerador reconstruye la señal digital (bits) para eliminar el ruido y la distorsión acumulada."
+  },
+  {
+    "id": 1031,
+    "texto": "La topología en estrella es la más común en redes LAN modernas.",
+    "respuesta": true,
+    "explicacion": "Facilita la gestión, escalabilidad y aislamiento de fallos."
+  },
+  {
+    "id": 1032,
+    "texto": "En una topología de bus, si el cable principal se corta, toda la red deja de funcionar.",
+    "respuesta": true,
+    "explicacion": "Al no haber terminación, las señales rebotan y el medio queda inutilizado."
+  },
+  {
+    "id": 1033,
+    "texto": "La topología lógica de una red siempre debe coincidir con su topología física.",
+    "respuesta": false,
+    "explicacion": "Ejemplo: Redes conectadas a un Hub tienen física de estrella pero lógica de bus."
+  },
+  {
+    "id": 1034,
+    "texto": "ATM utiliza una técnica de conmutación de circuitos virtuales.",
+    "respuesta": true,
+    "explicacion": "Combina la eficiencia de paquetes con la garantía de orden de los circuitos."
+  },
+  {
+    "id": 1035,
+    "texto": "Las celdas ATM tienen un tamaño fijo de 53 bytes.",
+    "respuesta": true,
+    "explicacion": "5 bytes de cabecera y 48 de datos (payload)."
+  },
+  {
+    "id": 1036,
+    "texto": "ATM permite definir diferentes categorías de QoS (CBR, VBR, UBR).",
+    "respuesta": true,
+    "explicacion": "Esto permite priorizar voz y video sobre datos menos críticos."
+  },
+  {
+    "id": 1037,
+    "texto": "MPLS sustituye el encaminamiento IP tradicional por una conmutación basada en etiquetas.",
+    "respuesta": true,
+    "explicacion": "Multi-Protocol Label Switching. Mejora la velocidad al evitar búsquedas largas en tablas de rutas."
+  },
+  {
+    "id": 1038,
+    "texto": "Un router MPLS de borde (LER) es el que añade o quita las etiquetas a los paquetes.",
+    "respuesta": true,
+    "explicacion": "Label Edge Router. Realiza la entrada/salida al dominio MPLS."
+  },
+  {
+    "id": 1039,
+    "texto": "La voz sobre IP (VoIP) requiere obligatoriamente una red de conmutación de circuitos.",
+    "respuesta": false,
+    "explicacion": "VoIP funciona sobre redes de paquetes (IP)."
+  },
+  {
+    "id": 1040,
+    "texto": "Un Softphone es un software que permite hacer llamadas VoIP desde un PC o móvil.",
+    "respuesta": true,
+    "explicacion": "Emula las funciones de un teléfono físico."
+  },
+  {
+    "id": 1041,
+    "texto": "El protocolo SIP se utiliza para el establecimiento y control de sesiones multimedia en VoIP.",
+    "respuesta": true,
+    "explicacion": "Session Initiation Protocol. Es el estándar más usado."
+  },
+  {
+    "id": 1042,
+    "texto": "En una red telefónica E1, se transmiten 8.000 tramas por segundo.",
+    "respuesta": true,
+    "explicacion": "Cada trama dura 125 microsegundos (1/8000)."
+  },
+  {
+    "id": 1043,
+    "texto": "La velocidad total de un enlace E1 es de 2.048 Mbps.",
+    "respuesta": true,
+    "explicacion": "32 canales * 8 bits/canal * 8.000 tramas/s = 2.048.000 bps."
+  },
+  {
+    "id": 1044,
+    "texto": "En un sistema E1, el canal 0 se utiliza habitualmente para la sincronización.",
+    "respuesta": true,
+    "explicacion": "Y el canal 16 para señalización."
+  },
+  {
+    "id": 1045,
+    "texto": "El sistema T1 (americano) tiene 24 canales de voz.",
+    "respuesta": true,
+    "explicacion": "A diferencia del E1 que tiene 30 canales de voz útiles."
+  },
+  {
+    "id": 1046,
+    "texto": "SDH es la jerarquía digital síncrona estándar en Europa.",
+    "respuesta": true,
+    "explicacion": "Su equivalente americano es SONET."
+  },
+  {
+    "id": 1047,
+    "texto": "El nivel base de SDH es el STM-1, con una velocidad de 155 Mbps.",
+    "respuesta": true,
+    "explicacion": "Equivale a 3 veces el nivel base de SONET (STS-1)."
+  },
+  {
+    "id": 1048,
+    "texto": "Un ADM (Add-Drop Multiplexor) en SDH permite extraer un canal de baja velocidad sin demultiplexar toda la trama.",
+    "respuesta": true,
+    "explicacion": "Es una de las grandes ventajas de SDH sobre PDH."
+  },
+  {
+    "id": 1049,
+    "texto": "Las redes SDH suelen configurarse en anillo para ofrecer autorrecuperación (redundancia).",
+    "respuesta": true,
+    "explicacion": "Si se corta un sentido, el tráfico se encamina por el sentido contrario."
+  },
+  {
+    "id": 1050,
+    "texto": "En cableado estructurado, un 'Patch Panel' sirve para organizar las conexiones en el rack.",
+    "respuesta": true,
+    "explicacion": "Interconecta el cableado horizontal con los equipos activos (switches)."
+  },
+  {
+    "id": 1051,
+    "texto": "La altura de los equipos en un rack se mide en Unidades 'U', donde 1U son 1.75 pulgadas.",
+    "respuesta": true,
+    "explicacion": "Es el estándar para dimensionar servidores y switches."
+  },
+  {
+    "id": 1052,
+    "texto": "Un rack estándar tiene un ancho de 19 pulgadas.",
+    "respuesta": true,
+    "explicacion": "Es la medida entre los perfiles de montaje verticales."
+  },
+  {
+    "id": 1053,
+    "texto": "El cableado horizontal va desde el puesto de usuario hasta el armario de telecomunicaciones de la planta.",
+    "respuesta": true,
+    "explicacion": "Incluye la roseta, el cable y el patch panel."
+  },
+  {
+    "id": 1054,
+    "texto": "El 'Backbone' o cableado vertical interconecta los diferentes armarios de planta entre sí.",
+    "respuesta": true,
+    "explicacion": "Suele hacerse con fibra óptica para soportar más tráfico y distancia."
+  },
+  {
+    "id": 1055,
+    "texto": "Un latiguillo (patch cord) no debe superar los 5 metros según las recomendaciones generales de diseño.",
+    "respuesta": true,
+    "explicacion": "Para no exceder la atenuación total permitida en el canal de 100m."
+  },
+  {
+    "id": 1056,
+    "texto": "El estándar T568B es el más utilizado actualmente para el crimpado de conectores RJ45.",
+    "respuesta": true,
+    "explicacion": "Define el orden de colores de los 4 pares."
+  },
+  {
+    "id": 1057,
+    "texto": "En Ethernet 10/100, solo se utilizan 2 de los 4 pares del cable UTP.",
+    "respuesta": true,
+    "explicacion": "Pares 1-2 para transmitir y 3-6 para recibir. En Gigabit se usan los 4."
+  },
+  {
+    "id": 1058,
+    "texto": "Un 'bridge' opera en la capa 3 de OSI.",
+    "respuesta": false,
+    "explicacion": "Opera en la capa 2 (Enlace). Los routers operan en la capa 3."
+  },
+  {
+    "id": 1059,
+    "texto": "Un router toma decisiones basadas en direcciones IP.",
+    "respuesta": true,
+    "explicacion": "Utiliza tablas de rutas para reenviar paquetes entre redes."
+  },
+  {
+    "id": 1060,
+    "texto": "El protocolo ICMP se usa para el comando 'ping'.",
+    "respuesta": true,
+    "explicacion": "Utiliza mensajes Echo Request y Echo Reply."
+  },
+  {
+    "id": 1061,
+    "texto": "El protocolo ARP traduce direcciones IP a direcciones MAC.",
+    "respuesta": true,
+    "explicacion": "Address Resolution Protocol. Es esencial para la comunicación en una LAN Ethernet."
+  },
+  {
+    "id": 1062,
+    "texto": "El servidor DNS traduce nombres de dominio (como google.com) en direcciones IP.",
+    "respuesta": true,
+    "explicacion": "Domain Name System. Evita que tengamos que recordar números IP."
+  },
+  {
+    "id": 1063,
+    "texto": "El protocolo DHCP asigna direcciones IP de forma automática a los dispositivos.",
+    "respuesta": true,
+    "explicacion": "Dynamic Host Configuration Protocol. Facilita la gestión de red."
+  },
+  {
+    "id": 1064,
+    "texto": "Una máscara de subred /24 equivale a 255.255.255.0.",
+    "respuesta": true,
+    "explicacion": "Indica que los primeros 24 bits son de red y los últimos 8 de host."
+  },
+  {
+    "id": 1065,
+    "texto": "El direccionamiento IPv6 utiliza 128 bits.",
+    "respuesta": true,
+    "explicacion": "Para solventar el agotamiento de direcciones de IPv4 (que usa 32 bits)."
+  },
+  {
+    "id": 1066,
+    "texto": "Un Gateway o Puerta de Enlace es el dispositivo que permite salir de la red local hacia Internet.",
+    "respuesta": true,
+    "explicacion": "Normalmente es la dirección IP de la interfaz interna del router."
+  },
+  {
+    "id": 1067,
+    "texto": "El término 'Full Dúplex' significa que se puede transmitir y recibir simultáneamente.",
+    "respuesta": true,
+    "explicacion": "A diferencia del Half Dúplex donde solo se puede hacer una cosa a la vez (como un Walkie-talkie)."
+  },
+  {
+    "id": 1068,
+    "texto": "La atenuación es la pérdida de potencia de una señal al propagarse por un medio.",
+    "respuesta": true,
+    "explicacion": "Aumenta con la distancia y la frecuencia."
+  },
+  {
+    "id": 1069,
+    "texto": "La diafonía (Crosstalk) es la interferencia causada por un par de cables sobre otro adyacente.",
+    "respuesta": true,
+    "explicacion": "Por eso se trenzan los cables, para cancelar este efecto."
+  },
+  {
+    "id": 1070,
+    "texto": "El ancho de banda se mide en Hercios (Hz) y la velocidad de transmisión en bits por segundo (bps).",
+    "respuesta": true,
+    "explicacion": "Aunque a menudo se confunden en el lenguaje coloquial."
+  },
+  {
+    "id": 1071,
+    "texto": "Una red con conmutación de paquetes gestiona mejor el tráfico 'a ráfagas' que una de circuitos.",
+    "respuesta": true,
+    "explicacion": "Aprovecha mejor el ancho de banda al no reservar recursos fijos."
+  },
+  {
+    "id": 1072,
+    "texto": "El 'jitter' es la variación en el retardo de llegada de los paquetes.",
+    "respuesta": true,
+    "explicacion": "Es crítico en aplicaciones de tiempo real como VoIP o Video."
+  },
+  {
+    "id": 1073,
+    "texto": "Un firewall analiza el tráfico de red para permitir o bloquear conexiones según reglas de seguridad.",
+    "respuesta": true,
+    "explicacion": "Puede filtrar por IP, puerto o protocolo."
+  },
+  {
+    "id": 1074,
+    "texto": "La tecnología ADSL es asimétrica porque tiene más velocidad de descarga que de subida.",
+    "respuesta": true,
+    "explicacion": "Asymmetric Digital Subscriber Line."
+  },
+  {
+    "id": 1075,
+    "texto": "FTTH significa 'Fiber To The Home' (Fibra hasta el hogar).",
+    "respuesta": true,
+    "explicacion": "La fibra llega directamente hasta el ONT dentro de la casa."
+  },
+  {
+    "id": 1076,
+    "texto": "En fibra óptica, el revestimiento (cladding) tiene un índice de refracción menor que el núcleo.",
+    "respuesta": true,
+    "explicacion": "Para que se produzca la reflexión total interna que guía la luz."
+  },
+  {
+    "id": 1077,
+    "texto": "Un cable de categoría 5e es suficiente para soportar Gigabit Ethernet (1000 Mbps).",
+    "respuesta": true,
+    "explicacion": "Es la mejora mínima necesaria sobre Cat 5."
+  },
+  {
+    "id": 1078,
+    "texto": "El protocolo TCP utiliza un sistema de 'ventana deslizante' para el control de flujo.",
+    "respuesta": true,
+    "explicacion": "Permite enviar varios paquetes antes de esperar una confirmación (ACK)."
+  },
+  {
+    "id": 1079,
+    "texto": "UDP no tiene mecanismos de recuperación de errores.",
+    "respuesta": true,
+    "explicacion": "Si un paquete se pierde, la capa de transporte no hace nada; debe gestionarlo la aplicación si es necesario."
+  },
+  {
+    "id": 1080,
+    "texto": "El puerto 80 es el estándar para el protocolo HTTP (web).",
+    "respuesta": true,
+    "explicacion": "Y el 443 para HTTPS."
+  },
+  {
+    "id": 1081,
+    "texto": "Una red VPN crea un 'túnel' seguro y cifrado sobre una red pública como Internet.",
+    "respuesta": true,
+    "explicacion": "Virtual Private Network."
+  },
+  {
+    "id": 1082,
+    "texto": "El ruido impulsivo es causado por fuentes externas como motores o rayos y es difícil de predecir.",
+    "respuesta": true,
+    "explicacion": "A diferencia del ruido térmico que es constante."
+  },
+  {
+    "id": 1083,
+    "texto": "La codificación Manchester se utiliza en el estándar Ethernet 10Base-T.",
+    "respuesta": true,
+    "explicacion": "Asegura que siempre haya transiciones para facilitar la sincronización del reloj."
+  },
+  {
+    "id": 1084,
+    "texto": "En la codificación diferencial, el valor del bit depende de si hay un cambio o no respecto al estado anterior.",
+    "respuesta": true,
+    "explicacion": "Es más robusta frente a la inversión de polaridad de los cables."
+  },
+  {
+    "id": 1085,
+    "texto": "El comando 'traceroute' muestra el camino que sigue un paquete a través de los routers hasta el destino.",
+    "respuesta": true,
+    "explicacion": "Usa el campo TTL (Time To Live) de los paquetes IP."
+  },
+  {
+    "id": 1086,
+    "texto": "Un Hub es un dispositivo de capa 2.",
+    "respuesta": false,
+    "explicacion": "Es de capa 1 (Física), ya que solo repite señales eléctricas por todos sus puertos."
+  },
+  {
+    "id": 1087,
+    "texto": "La técnica CSMA/CA se utiliza en redes Wi-Fi (802.11).",
+    "respuesta": true,
+    "explicacion": "Collision Avoidance. En redes inalámbricas no se pueden detectar colisiones mientras se transmite."
+  },
+  {
+    "id": 1088,
+    "texto": "Un SSID es el nombre de una red inalámbrica Wi-Fi.",
+    "respuesta": true,
+    "explicacion": "Service Set Identifier."
+  },
+  {
+    "id": 1089,
+    "texto": "WPA2 es un protocolo de seguridad para redes inalámbricas.",
+    "respuesta": true,
+    "explicacion": "Sustituyó al inseguro WEP."
+  },
+  {
+    "id": 1090,
+    "texto": "La fibra óptica es inmune a las interferencias electromagnéticas (EMI).",
+    "respuesta": true,
+    "explicacion": "Porque transmite luz (fotones) en lugar de electricidad (electrones)."
+  },
+  {
+    "id": 1091,
+    "texto": "El protocolo SNMP se utiliza para la gestión y monitorización de dispositivos de red.",
+    "respuesta": true,
+    "explicacion": "Simple Network Management Protocol."
+  },
+  {
+    "id": 1092,
+    "texto": "Una colisión ocurre cuando dos dispositivos transmiten al mismo tiempo en un medio compartido.",
+    "respuesta": true,
+    "explicacion": "Las señales se mezclan y quedan ilegibles."
+  },
+  {
+    "id": 1093,
+    "texto": "El tiempo de propagación es lo que tarda un bit en viajar desde el emisor al receptor.",
+    "respuesta": true,
+    "explicacion": "Depende de la distancia y la velocidad de la luz en el medio."
+  },
+  {
+    "id": 1094,
+    "texto": "El protocolo FTP utiliza dos puertos: uno para control (21) y otro para datos (20).",
+    "respuesta": true,
+    "explicacion": "Es un ejemplo de protocolo con conexiones separadas."
+  },
+  {
+    "id": 1095,
+    "texto": "El término 'Hot-Swap' significa que se puede cambiar un componente sin apagar el equipo.",
+    "respuesta": true,
+    "explicacion": "Muy común en discos duros de servidores y fuentes de alimentación."
+  },
+  {
+    "id": 1096,
+    "texto": "Una red de área amplia (WAN) suele interconectar varias redes LAN a través de grandes distancias.",
+    "respuesta": true,
+    "explicacion": "Utiliza servicios de operadores de telecomunicaciones."
+  },
+  {
+    "id": 1097,
+    "texto": "El bit de paridad es una forma sencilla de detectar errores de un solo bit.",
+    "respuesta": true,
+    "explicacion": "Se añade un bit para que el número total de '1' sea par o impar."
+  },
+  {
+    "id": 1098,
+    "texto": "La suma de comprobación (Checksum) se usa en las cabeceras de IP y TCP para verificar la integridad.",
+    "respuesta": true,
+    "explicacion": "Si el cálculo no coincide al recibir, el paquete se descarta."
+  },
+  {
+    "id": 1099,
+    "texto": "La multiplexación por división de tiempo (TDM) asigna a cada usuario un intervalo de tiempo fijo en el canal.",
+    "respuesta": true,
+    "explicacion": "Es la base de la jerarquía digital (E1/T1)."
+  },
+  {
+    "id": 1100,
+    "texto": "La multiplexación por división de frecuencia (FDM) divide el ancho de banda del canal en sub-canales de distinta frecuencia.",
+    "respuesta": true,
+    "explicacion": "Se usaba en la telefonía analógica y en la radio/TV."
+  },
+  {
+    "id": 1101,
+    "texto": "Un sistema de cableado de Categoría 6a permite 10 Gbps hasta los 100 metros.",
+    "respuesta": true,
+    "explicacion": "Es la mejora sobre Cat 6 para soportar 10GBase-T en distancias estándar."
+  },
+  {
+    "id": 1102,
+    "texto": "El protocolo Telnet envía la información (incluidas contraseñas) en texto plano, sin cifrar.",
+    "respuesta": true,
+    "explicacion": "Por eso ha sido sustituido por SSH (Secure Shell)."
+  },
+  {
+    "id": 1103,
+    "texto": "El campo TTL en un paquete IP evita que este circule infinitamente por la red en caso de bucle.",
+    "respuesta": true,
+    "explicacion": "Cada router resta 1 al TTL; si llega a 0, el paquete se descarta."
+  },
+  {
+    "id": 1104,
+    "texto": "La dirección IP 127.0.0.1 se conoce como dirección de 'loopback' o bucle local.",
+    "respuesta": true,
+    "explicacion": "Se usa para probar la propia pila de protocolos del equipo."
+  },
+  {
+    "id": 1105,
+    "texto": "Un dominio de broadcast es el área de una red donde un paquete de difusión llega a todos los nodos.",
+    "respuesta": true,
+    "explicacion": "Los routers delimitan (cortan) los dominios de broadcast; los switches no."
+  },
+  {
+    "id": 1106,
+    "texto": "VLAN significa 'Virtual LAN' y permite segmentar una red física en varias redes lógicas independientes.",
+    "respuesta": true,
+    "explicacion": "Mejora la seguridad y reduce el tráfico de broadcast."
+  },
+  {
+    "id": 1107,
+    "texto": "El protocolo Spanning Tree (STP) evita bucles en redes con switches.",
+    "respuesta": true,
+    "explicacion": "Bloquea puertos redundantes para que solo haya un camino activo."
+  },
+  {
+    "id": 1108,
+    "texto": "El modelo de referencia OSI fue creado por la ISO.",
+    "respuesta": true,
+    "explicacion": "International Organization for Standardization."
+  },
+  {
+    "id": 1109,
+    "texto": "La unidad de datos de la capa de transporte se llama Segmento.",
+    "respuesta": true,
+    "explicacion": "En la capa de red se llama Paquete y en enlace Trama."
+  },
+  {
+    "id": 1110,
+    "texto": "NAT permite que varios dispositivos de una red privada usen una sola dirección IP pública para salir a Internet.",
+    "respuesta": true,
+    "explicacion": "Network Address Translation. Ayuda a conservar direcciones IPv4."
+  },
+  {
+    "id": 1111,
+    "texto": "Un puerto es un número de 16 bits usado por la capa de transporte para identificar aplicaciones.",
+    "respuesta": true,
+    "explicacion": "Rango de 0 a 65535."
+  },
+  {
+    "id": 1112,
+    "texto": "Las direcciones IP de clase C comienzan con el primer octeto en el rango 192-223.",
+    "respuesta": true,
+    "explicacion": "Es el estándar antiguo de direccionamiento con clase."
+  },
+  {
+    "id": 1113,
+    "texto": "BGP es el protocolo principal que se usa para el encaminamiento entre diferentes Sistemas Autónomos en Internet.",
+    "respuesta": true,
+    "explicacion": "Border Gateway Protocol."
+  },
+  {
+    "id": 1114,
+    "texto": "Un proxy actúa como intermediario entre un cliente y un servidor, a menudo para filtrar o cachear contenido.",
+    "respuesta": true,
+    "explicacion": "Muy común en redes corporativas."
+  },
+  {
+    "id": 1115,
+    "texto": "La latencia es el retraso total que sufre un paquete desde que sale del emisor hasta que llega al receptor.",
+    "respuesta": true,
+    "explicacion": "Suma de retardos de propagación, transmisión, cola y procesamiento."
+  },
+  {
+    "id": 1116,
+    "texto": "El caudal (Throughput) es la cantidad de datos reales transferidos con éxito por unidad de tiempo.",
+    "respuesta": true,
+    "explicacion": "Suele ser menor que la velocidad nominal de la línea por las cabeceras y errores."
+  },
+  {
+    "id": 1117,
+    "texto": "En fibra óptica, el fenómeno de la atenuación se mide en decibelios por kilómetro (dB/km).",
+    "respuesta": true,
+    "explicacion": "Indica cuánta señal se pierde por cada km de cable."
+  },
+  {
+    "id": 1118,
+    "texto": "Los cables de fibra monomodo suelen tener una cubierta de color amarillo por convención.",
+    "respuesta": true,
+    "explicacion": "Y las multimodo suelen ser naranjas o aqua."
+  },
+  {
+    "id": 1119,
+    "texto": "El estándar 802.3u corresponde a Fast Ethernet (100 Mbps).",
+    "respuesta": true,
+    "explicacion": "Evolución del original de 10 Mbps."
+  },
+  {
+    "id": 1120,
+    "texto": "El estándar 802.3z corresponde a Gigabit Ethernet sobre fibra.",
+    "respuesta": true,
+    "explicacion": "Mientras que 802.3ab es sobre cobre (par trenzado)."
+  },
+  {
+    "id": 1121,
+    "texto": "El proceso de cuantificación uniforme asigna el mismo tamaño a todos los intervalos de cuantificación.",
+    "respuesta": true,
+    "explicacion": "A diferencia de la cuantificación no uniforme que asigna más niveles a las señales débiles (Leyes A y Mu)."
+  },
+  {
+    "id": 1122,
+    "texto": "Un 'Transceiver' es un dispositivo que convierte señales de un medio a otro (ej. de cobre a fibra).",
+    "respuesta": true,
+    "explicacion": "Transmitter + Receiver."
+  },
+  {
+    "id": 1123,
+    "texto": "La impedancia característica de un cable de par trenzado UTP suele ser de 100 ohmios.",
+    "respuesta": true,
+    "explicacion": "Es un parámetro crítico para evitar reflexiones de señal."
+  },
+  {
+    "id": 1124,
+    "texto": "Un analizador de protocolos (como Wireshark) permite capturar y ver el contenido de los paquetes que circulan por la red.",
+    "respuesta": true,
+    "explicacion": "Herramienta fundamental para diagnóstico y estudio."
+  },
+  {
+    "id": 1125,
+    "texto": "El término 'Broadband' (Banda Ancha) se refiere a tecnologías que permiten transmitir múltiples señales simultáneamente usando diferentes frecuencias.",
+    "respuesta": true,
+    "explicacion": "Como el cable módem o el ADSL."
+  },
+  {
+    "id": 1126,
+    "texto": "La técnica WDM en fibra óptica equivale a la técnica FDM en radio.",
+    "respuesta": true,
+    "explicacion": "Wavelength Division Multiplexing. Envía diferentes colores (longitudes de onda) por la misma fibra."
+  },
+  {
+    "id": 1127,
+    "texto": "Un switch de nivel 3 puede realizar funciones de encaminamiento IP.",
+    "respuesta": true,
+    "explicacion": "Combina la velocidad de conmutación de un switch con la inteligencia de un router."
+  },
+  {
+    "id": 1128,
+    "texto": "El comando 'ipconfig' (en Windows) o 'ifconfig/ip addr' (en Linux) muestra la configuración IP del equipo.",
+    "respuesta": true,
+    "explicacion": "Muestra IP, máscara, gateway y DNS."
+  },
+  {
+    "id": 1129,
+    "texto": "La fragmentación IP ocurre cuando un paquete es más grande que la MTU del siguiente enlace por el que debe pasar.",
+    "respuesta": true,
+    "explicacion": "El router divide el paquete en trozos más pequeños."
+  },
+  {
+    "id": 1130,
+    "texto": "El protocolo UDP es preferible para el streaming de video en directo porque el retardo de retransmisión de TCP sería inaceptable.",
+    "respuesta": true,
+    "explicacion": "En directo es mejor perder un frame que pausar la imagen para esperar un reenvío."
+  },
+  {
+    "id": 1131,
+    "texto": "La dirección de red se obtiene haciendo una operación AND lógica entre la dirección IP y la máscara de subred.",
+    "respuesta": true,
+    "explicacion": "Es el proceso que siguen los routers para saber a qué red pertenece un destino."
+  },
+  {
+    "id": 1132,
+    "texto": "Un 'socket' es la combinación de una dirección IP y un número de puerto.",
+    "respuesta": true,
+    "explicacion": "Define de forma única un extremo de una comunicación en la red."
+  },
+  {
+    "id": 1133,
+    "texto": "La multiplexación por división de código (CDMA) permite que múltiples usuarios usen la misma frecuencia al mismo tiempo usando códigos únicos.",
+    "respuesta": true,
+    "explicacion": "Muy común en telefonía móvil 3G."
+  },
+  {
+    "id": 1134,
+    "texto": "El bit rate de un canal de voz digitalizado estándar es de 64 kbps.",
+    "respuesta": true,
+    "explicacion": "8000 muestras/s * 8 bits/muestra."
+  },
+  {
+    "id": 1135,
+    "texto": "La modulación ASK varía la amplitud de la señal portadora para representar ceros y unos.",
+    "respuesta": true,
+    "explicacion": "Amplitude Shift Keying. Es la más sencilla y sensible al ruido."
+  },
+  {
+    "id": 1136,
+    "texto": "La modulación FSK varía la frecuencia de la portadora.",
+    "respuesta": true,
+    "explicacion": "Frequency Shift Keying."
+  },
+  {
+    "id": 1137,
+    "texto": "La modulación PSK varía la fase de la portadora.",
+    "respuesta": true,
+    "explicacion": "Phase Shift Keying. Más robusta que ASK."
+  },
+  {
+    "id": 1138,
+    "texto": "Un módem convierte señales digitales del ordenador en señales analógicas para la línea telefónica (y viceversa).",
+    "respuesta": true,
+    "explicacion": "Modulador-Demodulador."
+  },
+  {
+    "id": 1139,
+    "texto": "La fibra óptica de salto de índice tiene un núcleo con índice de refracción uniforme.",
+    "respuesta": true,
+    "explicacion": "A diferencia de la de índice gradual donde varía suavemente para reducir la dispersión."
+  },
+  {
+    "id": 1140,
+    "texto": "El retardo de transmisión depende de la velocidad de la línea y del tamaño del paquete.",
+    "respuesta": true,
+    "explicacion": "R_trans = L (bits) / R (bps)."
+  },
+  {
+    "id": 1141,
+    "texto": "Un bridge transparente construye su tabla de reenvío observando el tráfico de entrada.",
+    "respuesta": true,
+    "explicacion": "No requiere configuración manual, aprende por sí solo."
+  },
+  {
+    "id": 1142,
+    "texto": "La topología irregular es típica en las redes WAN de los proveedores de servicios.",
+    "respuesta": true,
+    "explicacion": "Los nodos se conectan según conveniencia geográfica y económica."
+  },
+  {
+    "id": 1143,
+    "texto": "En una red punto a punto, cada enlace conecta exactamente dos dispositivos.",
+    "respuesta": true,
+    "explicacion": "Como un cable serie entre dos routers."
+  },
+  {
+    "id": 1144,
+    "texto": "El protocolo SMTP se utiliza para el envío de correos electrónicos entre servidores.",
+    "respuesta": true,
+    "explicacion": "Simple Mail Transfer Protocol."
+  },
+  {
+    "id": 1145,
+    "texto": "Los protocolos POP3 e IMAP se utilizan para que el cliente descargue o lea sus correos del servidor.",
+    "respuesta": true,
+    "explicacion": "IMAP permite mantener los correos en el servidor y sincronizar varios dispositivos."
+  },
+  {
+    "id": 1146,
+    "texto": "SSH utiliza el puerto 22 de forma predeterminada.",
+    "respuesta": true,
+    "explicacion": "Es el estándar para gestión remota segura."
+  },
+  {
+    "id": 1147,
+    "texto": "Un ataque de denegación de servicio (DoS) intenta inundar un sistema con tanto tráfico que este deje de responder.",
+    "respuesta": true,
+    "explicacion": "DDoS si el ataque proviene de múltiples fuentes distribuidas."
+  },
+  {
+    "id": 1148,
+    "texto": "El término 'Ancho de Banda' en redes de datos se suele usar para referirse a la capacidad o velocidad de transferencia de la línea.",
+    "respuesta": true,
+    "explicacion": "Aunque técnicamente en física se refiere al rango de frecuencias en Hz."
+  },
+  {
+    "id": 1149,
+    "texto": "La fibra óptica plástica (POF) es más barata y fácil de instalar pero tiene mucha más atenuación que la de vidrio.",
+    "respuesta": true,
+    "explicacion": "Se usa para distancias muy cortas (dentro de un coche o casa)."
+  },
+  {
+    "id": 1150,
+    "texto": "Un conector LC es mucho más pequeño que un conector SC, permitiendo mayor densidad de puertos.",
+    "respuesta": true,
+    "explicacion": "Se usa mucho en switches de alta gama y transceptores SFP."
+  },
+  {
+    "id": 1151,
+    "texto": "El modelo OSI fue diseñado antes que la arquitectura TCP/IP fuera ampliamente adoptada.",
+    "respuesta": true,
+    "explicacion": "Fue un esfuerzo de estandarización formal que llegó después del desarrollo práctico de ARPANET/Internet."
+  },
+  {
+    "id": 1152,
+    "texto": "La multiplexación estadística permite que un usuario use todo el ancho de banda del canal si los demás están inactivos.",
+    "respuesta": true,
+    "explicacion": "Es la base de la conmutación de paquetes moderna."
+  },
+  {
+    "id": 1153,
+    "texto": "Un dominio de colisión se limita a un segmento de red donde los paquetes pueden chocar físicamente.",
+    "respuesta": true,
+    "explicacion": "Los switches dividen dominios de colisión por puerto."
+  },
+  {
+    "id": 1154,
+    "texto": "El direccionamiento IP privado (ej. 192.168.x.x) no es enrutable directamente en la Internet pública.",
+    "respuesta": true,
+    "explicacion": "Requiere NAT en el router de salida."
+  },
+  {
+    "id": 1155,
+    "texto": "La arquitectura 'Cajas + Líneas' es el modelo clásico de evolución de redes.",
+    "respuesta": true,
+    "explicacion": "Cajas (nodos/switches/routers) interconectadas por líneas (fibra/cobre/radio)."
+  },
+  {
+    "id": 1156,
+    "texto": "El diseño de red jerárquico facilita la escalabilidad y la gestión de fallos.",
+    "respuesta": true,
+    "explicacion": "Divide la red en capas (Acceso, Distribución, Core)."
+  },
+  {
+    "id": 1157,
+    "texto": "La capa de Core en un diseño jerárquico debe ser lo más rápida y sencilla posible, sin filtros complejos.",
+    "respuesta": true,
+    "explicacion": "Su único objetivo es el transporte masivo de datos a alta velocidad."
+  },
+  {
+    "id": 1158,
+    "texto": "Un servidor de archivos centralizado es más fácil de respaldar (backup) que los archivos distribuidos en cada PC.",
+    "respuesta": true,
+    "explicacion": "Ventaja de la arquitectura cliente-servidor."
+  },
+  {
+    "id": 1159,
+    "texto": "El término 'Escalabilidad' se refiere a la capacidad de una red para crecer sin perder rendimiento ni requerir rediseños totales.",
+    "respuesta": true,
+    "explicacion": "Fundamental en proyectos corporativos."
+  },
+  {
+    "id": 1160,
+    "texto": "La redundancia en una red mejora la disponibilidad y la fiabilidad ante fallos de componentes.",
+    "respuesta": true,
+    "explicacion": "Tener dos fuentes de alimentación o dos routers de salida."
+  },
+  {
+    "id": 1161,
+    "texto": "Un cable de consola (rollover) se usa para configurar inicialmente un switch o router conectándolo a un puerto serie/USB de un PC.",
+    "respuesta": true,
+    "explicacion": "No es un cable de red de datos estándar."
+  },
+  {
+    "id": 1162,
+    "texto": "El protocolo H.323 es otra alternativa a SIP para telefonía IP.",
+    "respuesta": true,
+    "explicacion": "Estándar de la ITU-T, más antiguo y complejo que SIP."
+  },
+  {
+    "id": 1163,
+    "texto": "En fibra óptica, el 'jitter' también puede ser causado por la dispersión cromática.",
+    "respuesta": true,
+    "explicacion": "Diferentes colores de luz viajan a diferentes velocidades por el vidrio."
+  },
+  {
+    "id": 1164,
+    "texto": "La técnica PAM-5 se utiliza en Gigabit Ethernet sobre cobre (1000Base-T).",
+    "respuesta": true,
+    "explicacion": "Pulse Amplitude Modulation con 5 niveles."
+  },
+  {
+    "id": 1165,
+    "texto": "Un repetidor de señal no puede conectar una red Ethernet con una red Token Ring.",
+    "respuesta": true,
+    "explicacion": "Al ser de capa 1, no entiende de protocolos ni tramas; solo repite bits."
+  },
+  {
+    "id": 1166,
+    "texto": "Un router puede interconectar redes con diferentes tecnologías de nivel 2 (ej. Ethernet y Frame Relay).",
+    "respuesta": true,
+    "explicacion": "Como trabaja en capa 3, desencapsula la trama de un tipo y la encapsula en el otro."
+  },
+  {
+    "id": 1167,
+    "texto": "El protocolo de transporte UDP es 'ligero' porque su cabecera solo tiene 8 bytes.",
+    "respuesta": true,
+    "explicacion": "Frente a los 20 bytes mínimos de TCP."
+  },
+  {
+    "id": 1168,
+    "texto": "La fragmentación de paquetes en IPv4 puede ser realizada por los routers intermedios.",
+    "respuesta": true,
+    "explicacion": "En IPv6, solo el host de origen puede fragmentar."
+  },
+  {
+    "id": 1169,
+    "texto": "El protocolo ARP es dinámico: las entradas de la tabla ARP caducan después de un tiempo si no se usan.",
+    "respuesta": true,
+    "explicacion": "Para adaptarse a cambios en la red (ej. cambio de tarjeta de red)."
+  },
+  {
+    "id": 1170,
+    "texto": "Un switch 'Cut-Through' empieza a reenviar la trama antes de haberla recibido por completo.",
+    "respuesta": true,
+    "explicacion": "Reduce la latencia pero puede propagar tramas corruptas (con errores)."
+  },
+  {
+    "id": 1171,
+    "texto": "Un switch 'Store-and-Forward' verifica el CRC de la trama antes de reenviarla.",
+    "respuesta": true,
+    "explicacion": "Es más seguro pero añade más latencia."
+  },
+  {
+    "id": 1172,
+    "texto": "La dirección de broadcast en una red /24 termina siempre en .255.",
+    "respuesta": true,
+    "explicacion": "Todos los bits de host a '1'."
+  },
+  {
+    "id": 1173,
+    "texto": "El rango de direcciones 169.254.x.x (APIPA) se usa cuando un equipo no consigue IP por DHCP.",
+    "respuesta": true,
+    "explicacion": "Permite comunicación básica en la LAN sin servidor DHCP."
+  },
+  {
+    "id": 1174,
+    "texto": "Un cable cruzado (crossover) se usaba antiguamente para conectar dos PCs o dos switches directamente.",
+    "respuesta": true,
+    "explicacion": "Hoy en día los puertos tienen Auto-MDIX y detectan el cable automáticamente."
+  },
+  {
+    "id": 1175,
+    "texto": "El MTU por defecto en Ethernet es de 1500 bytes.",
+    "respuesta": true,
+    "explicacion": "Maximum Transmission Unit. Es el tamaño máximo de la carga útil de la trama."
+  },
+  {
+    "id": 1176,
+    "texto": "Las tramas 'Jumbo Frames' permiten superar el límite de 1500 bytes en redes Gigabit.",
+    "respuesta": true,
+    "explicacion": "Pueden llegar hasta los 9000 bytes, reduciendo el procesamiento de cabeceras."
+  },
+  {
+    "id": 1177,
+    "texto": "El protocolo ICMPv6 sustituye a ARP en redes IPv6 mediante el proceso 'Neighbor Discovery'.",
+    "respuesta": true,
+    "explicacion": "IPv6 ya no usa broadcast, usa multicast para esto."
+  },
+  {
+    "id": 1178,
+    "texto": "El puerto 25 es el usado por SMTP.",
+    "respuesta": true,
+    "explicacion": "Para el intercambio de correo entre servidores."
+  },
+  {
+    "id": 1179,
+    "texto": "El puerto 110 es el usado por POP3.",
+    "respuesta": true,
+    "explicacion": "Para descarga de correo."
+  },
+  {
+    "id": 1180,
+    "texto": "El puerto 143 es el usado por IMAP.",
+    "respuesta": true,
+    "explicacion": "Para lectura/sincronización de correo."
+  },
+  {
+    "id": 1181,
+    "texto": "Un sistema de alimentación ininterrumpida (SAI/UPS) protege a los equipos de red ante cortes de luz y subidas de tensión.",
+    "respuesta": true,
+    "explicacion": "Crítico para la disponibilidad de la red."
+  },
+  {
+    "id": 1182,
+    "texto": "La atenuación en un cable de cobre aumenta si la temperatura sube.",
+    "respuesta": true,
+    "explicacion": "La resistencia del conductor aumenta con el calor."
+  },
+  {
+    "id": 1183,
+    "texto": "El 'Next Hop' (siguiente salto) es la dirección IP del próximo router en la ruta hacia el destino.",
+    "respuesta": true,
+    "explicacion": "Concepto clave en las tablas de rutas."
+  },
+  {
+    "id": 1184,
+    "texto": "Una ruta estática es configurada manualmente por el administrador.",
+    "respuesta": true,
+    "explicacion": "A diferencia de las dinámicas aprendidas por protocolos como OSPF o RIP."
+  },
+  {
+    "id": 1185,
+    "texto": "El protocolo OSPF es un protocolo de estado de enlace (Link State).",
+    "respuesta": true,
+    "explicacion": "Construye un mapa completo de la topología de la red."
+  },
+  {
+    "id": 1186,
+    "texto": "El protocolo RIP es un protocolo de vector de distancia.",
+    "respuesta": true,
+    "explicacion": "Solo conoce la distancia (saltos) y la dirección hacia el destino."
+  },
+  {
+    "id": 1187,
+    "texto": "En redes, el término 'convergencia' es el tiempo que tardan los routers en actualizar sus rutas tras un cambio en la topología.",
+    "respuesta": true,
+    "explicacion": "Cuanto más rápido converja la red, mejor."
+  },
+  {
+    "id": 1188,
+    "texto": "Un bucle de red en capa 2 puede causar una 'tormenta de broadcast' que bloquee toda la red.",
+    "respuesta": true,
+    "explicacion": "Porque las tramas de capa 2 no tienen TTL."
+  },
+  {
+    "id": 1189,
+    "texto": "El estándar IEEE 802.1Q define el etiquetado (tagging) de tramas para el uso de VLANs sobre enlaces troncales.",
+    "respuesta": true,
+    "explicacion": "Añade 4 bytes a la trama Ethernet."
+  },
+  {
+    "id": 1190,
+    "texto": "Un puerto 'Trunk' en un switch puede transportar tráfico de múltiples VLANs simultáneamente.",
+    "respuesta": true,
+    "explicacion": "Interconecta switches entre sí o con un router."
+  },
+  {
+    "id": 1191,
+    "texto": "La tecnología de radioenlace requiere generalmente 'línea de visión' (Line of Sight).",
+    "respuesta": true,
+    "explicacion": "Especialmente en frecuencias altas como microondas."
+  },
+  {
+    "id": 1192,
+    "texto": "Wi-Fi a 2.4 GHz tiene más alcance que a 5 GHz pero menos velocidad.",
+    "respuesta": true,
+    "explicacion": "Las frecuencias bajas atraviesan mejor los obstáculos."
+  },
+  {
+    "id": 1193,
+    "texto": "Bluetooth es una tecnología de red de área personal (PAN).",
+    "respuesta": true,
+    "explicacion": "IEEE 802.15.1."
+  },
+  {
+    "id": 1194,
+    "texto": "El protocolo de resolución de nombres en Internet es jerárquico.",
+    "respuesta": true,
+    "explicacion": "Raíz -> TLD (.com, .es) -> Dominio de segundo nivel (google.com)."
+  },
+  {
+    "id": 1195,
+    "texto": "Un registro DNS de tipo 'A' asocia un nombre a una dirección IPv4.",
+    "respuesta": true,
+    "explicacion": "Y un registro 'AAAA' asocia un nombre a una IPv6."
+  },
+  {
+    "id": 1196,
+    "texto": "Un registro DNS de tipo 'MX' identifica los servidores de correo de un dominio.",
+    "respuesta": true,
+    "explicacion": "Mail Exchange."
+  },
+  {
+    "id": 1197,
+    "texto": "El ancho de banda de un canal telefónico analógico está limitado deliberadamente entre 300 y 3400 Hz.",
+    "respuesta": true,
+    "explicacion": "Es suficiente para la inteligibilidad de la voz y ahorra recursos en la red."
+  },
+  {
+    "id": 1198,
+    "texto": "En la modulación PSK de 4 niveles (QPSK), se transmiten 2 bits por cada símbolo.",
+    "respuesta": true,
+    "explicacion": "log2(4) = 2."
+  },
+  {
+    "id": 1199,
+    "texto": "El modelo OSI es un modelo conceptual, no una implementación real de protocolos.",
+    "respuesta": true,
+    "explicacion": "Sirve como marco de referencia para la educación y el diseño de sistemas."
+  }
+]

@@ -1,5 +1,6 @@
 {
   "name": "redestest",
+  "homepage": "https://SamuelMegollaExposito.github.io/redes-quiz-app",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,7 +11,8 @@
     "coverage": "vitest run --coverage",
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
@@ -22,6 +24,7 @@
     "eslint": "^9.39.4",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-tsdoc": "^0.5.2",
+    "gh-pages": "^6.3.0",
     "globals": "^17.6.0",
     "prettier": "^3.8.3",
     "tsc-watch": "^7.2.0",
