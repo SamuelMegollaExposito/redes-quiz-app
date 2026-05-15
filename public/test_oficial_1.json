@@ -1,0 +1,145 @@
+{
+  "id": "examen-1",
+  "nombre": "Test Oficial 1",
+  "apartados": [
+    {
+      "id": "A",
+      "titulo": "Apartado A",
+      "subpreguntas": [
+        { "texto": "ATM es un protocolo exclusivo de nivel 3.", "respuesta": false, "explicacion": "ATM es nivel 2 (celdas)." },
+        { "texto": "Es posible multiplexar la comunicación a nivel de transporte.", "respuesta": true, "explicacion": "Se realiza mediante puertos (TCP/UDP)." },
+        { "texto": "El nivel de transporte no controla errores.", "respuesta": false, "explicacion": "TCP realiza control de errores y retransmisión." },
+        { "texto": "Los niveles 2 y 3 han de estar siempre presentes en una comunicación.", "respuesta": false, "explicacion": "No es una verdad absoluta en todos los contextos de red." },
+        { "texto": "Una MAN no puede ser parte de una WAN.", "respuesta": false, "explicacion": "Las redes MAN suelen ser nodos de una WAN." }
+      ]
+    },
+    {
+      "id": "B",
+      "titulo": "Apartado B",
+      "subpreguntas": [
+        { "texto": "La carga de una red no depende de la topología de la misma.", "respuesta": true, "explicacion": "Marcado como verdadero en el test oficial." },
+        { "texto": "La carga de una red depende del número de nodos activos.", "respuesta": false, "explicacion": "No es el factor determinante único según este test." },
+        { "texto": "La carga de una red depende del método de acceso empleado.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "La carga de una red siempre se mejora con un cambio de tecnología de red.", "respuesta": false, "explicacion": "Falso, puede empeorar o quedar igual." },
+        { "texto": "El empleo de los diferentes protocolos de comunicaciones está limitado por el valor de MTU.", "respuesta": false, "explicacion": "La MTU limita el tamaño del paquete, no el empleo del protocolo." }
+      ]
+    },
+    {
+      "id": "C",
+      "titulo": "Apartado C",
+      "subpreguntas": [
+        { "texto": "No es posible realizar broadcast en redes en anillo.", "respuesta": false, "explicacion": "Sí es posible." },
+        { "texto": "Para una red ATM los tiempos de espera medios son altos en condiciones de baja carga.", "respuesta": false, "explicacion": "Son bajos por la eficiencia de las celdas." },
+        { "texto": "No es posible obtener concurrencia en redes tipo Fast Ethernet.", "respuesta": false, "explicacion": "Los switches permiten concurrencia." },
+        { "texto": "Es posible obtener concurrencia en una red de tipo 802.3.", "respuesta": true, "explicacion": "Confirmado mediante segmentación y switching." },
+        { "texto": "Todas las redes disponen de nivel de distribución.", "respuesta": false, "explicacion": "Solo las redes con diseño jerárquico." }
+      ]
+    },
+    {
+      "id": "D",
+      "titulo": "Apartado D",
+      "subpreguntas": [
+        { "texto": "Las redes troncales que dan servicios de cable utilizan combinaciones de fibra y coaxial.", "respuesta": true, "explicacion": "Es la tecnología HFC (Hybrid Fiber Coaxial)." },
+        { "texto": "La dimensión de una red que utilice CSMA/CD es independiente del tiempo de propagación.", "respuesta": false, "explicacion": "Depende totalmente del tiempo de propagación para detectar colisiones." },
+        { "texto": "Un dispositivo 'hotswap' significa que soporta altas temperaturas.", "respuesta": false, "explicacion": "Significa intercambio en caliente." },
+        { "texto": "Un acceso básico RDSI incluye un canal E2.", "respuesta": false, "explicacion": "Falso, usa canales B y D." },
+        { "texto": "Un router trabaja más rápido que un bridge.", "respuesta": false, "explicacion": "Los bridges (L2) suelen ser más rápidos que los routers (L3)." }
+      ]
+    },
+    {
+      "id": "E",
+      "titulo": "Apartado E",
+      "subpreguntas": [
+        { "texto": "Los circuitos virtuales utilizan una vía de transmisión dedicada.", "respuesta": false, "explicacion": "Comparten medios físicos; la vía es lógica." },
+        { "texto": "En la conmutación de paquetes los nodos siempre realizan conversión de velocidad.", "respuesta": false, "explicacion": "No siempre es obligatorio." },
+        { "texto": "Se utilizan números de secuencia en el modelo de datagrama.", "respuesta": true, "explicacion": "Marcado como verdadero por el profesor." },
+        { "texto": "El costo en la conmutación de paquetes siempre será función del tiempo de conexión.", "respuesta": false, "explicacion": "Suele ser por volumen de datos." },
+        { "texto": "Un bridge trabaja más rápido que un router.", "respuesta": false, "explicacion": "No marcado en negrita en este bloque." }
+      ]
+    },
+    {
+      "id": "F",
+      "titulo": "Apartado F",
+      "subpreguntas": [
+        { "texto": "Las redes ATM tienen una limitación de distancia debido al protocolo que utilizan.", "respuesta": false, "explicacion": "No es una limitación inherente del protocolo." },
+        { "texto": "El término Attachment Unit Interface nunca se asocia a redes tipo Ethernet.", "respuesta": false, "explicacion": "AUI es propio de Ethernet antiguo." },
+        { "texto": "El tamaño mínimo de paquete en redes Ethernet se adoptó por convenio.", "respuesta": false, "explicacion": "Se adoptó por detección de colisiones física." },
+        { "texto": "Las redes tipo 802.3 permiten topología en estrella.", "respuesta": true, "explicacion": "Es la topología estándar hoy en día." },
+        { "texto": "Si cambio de método de acceso aumentará la velocidad de transmisión.", "respuesta": false, "explicacion": "No tiene por qué." }
+      ]
+    },
+    {
+      "id": "G",
+      "titulo": "Apartado G",
+      "subpreguntas": [
+        { "texto": "Frame Relay no permite enlaces por debajo de 2 Mbps.", "respuesta": false, "explicacion": "Permite enlaces de baja velocidad." },
+        { "texto": "Frame Relay permite enlaces por encima de 2 Mbps.", "respuesta": true, "explicacion": "Puede llegar a T3 (45 Mbps)." },
+        { "texto": "No se puede encapsular ATM sobre SDH.", "respuesta": false, "explicacion": "Sí se puede." },
+        { "texto": "Una MAN es siempre evolución de una LAN.", "respuesta": false, "explicacion": "Puede ser una red propia metropolitana." },
+        { "texto": "Si cambio el medio de transmisión deberé cambiar de tarjeta de red y el operativo de red.", "respuesta": false, "explicacion": "El operativo no cambia." }
+      ]
+    },
+    {
+      "id": "H",
+      "titulo": "Apartado H",
+      "subpreguntas": [
+        { "texto": "Es posible utilizar TCP/IP sobre líneas seriales.", "respuesta": true, "explicacion": "Mediante protocolos SLIP o PPP." },
+        { "texto": "No es posible utilizar TCP/IP en comunicaciones por satélite.", "respuesta": false, "explicacion": "Se usa con ajustes de ventana." },
+        { "texto": "Un dispositivo que tenga 'N' direcciones físicas debe tener 'N' direcciones lógicas.", "respuesta": false, "explicacion": "Puede tener una IP para múltiples MACs o viceversa." },
+        { "texto": "Las direcciones lógicas dependen de las direcciones físicas.", "respuesta": false, "explicacion": "Son independientes." },
+        { "texto": "Si cambio el medio de transmisión deberé cambiar de tarjeta de red.", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    },
+    {
+      "id": "I",
+      "titulo": "Apartado I",
+      "subpreguntas": [
+        { "texto": "Los datos transmitidos sobre redes Gigabit Ethernet son más rápidas que las ATM.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "Las redes ATM pueden transmitir video con QoS.", "respuesta": true, "explicacion": "ATM garantiza QoS mediante celdas fijas." },
+        { "texto": "RDSI utiliza conmutación de paquetes con circuito virtual permanente.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "RDSI utiliza conmutación de paquetes con circuito virtual conmutado.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "Un mismo router soporta hasta 3 diferentes protocolos de red", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    },
+    {
+      "id": "M",
+      "titulo": "Apartado M",
+      "subpreguntas": [
+        { "texto": "Una red a 1000Mbps conseguirá siempre mejores prestaciones que otra a 100Mbps.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "No se tarda lo mismo en transmitir un fichero de 1Kbyte por una línea de 128Kbps que enviar uno de 500 bits por una de 64Kbps.", "respuesta": true, "explicacion": "Marcado como verdadero por cálculo de tiempos." },
+        { "texto": "La velocidad en baudios nunca podrá ser 1/3 de la velocidad de transmisión serie.", "respuesta": false, "explicacion": "Depende de la modulación." },
+        { "texto": "No se puede emplear cable coaxial para transmitir en banda base.", "respuesta": false, "explicacion": "Ethernet original lo hacía." }
+      ]
+    },
+    {
+      "id": "Q",
+      "titulo": "Apartado Q",
+      "subpreguntas": [
+        { "texto": "RDSI es un protocolo derivado de TCPIP.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "El protocolo ICMP es de nivel 4.", "respuesta": false, "explicacion": "Es nivel 3." },
+        { "texto": "El servicio DHCP puede ejecutarse sobre una máquina con DNS.", "respuesta": true, "explicacion": "Ambos servicios pueden convivir en el mismo servidor." },
+        { "texto": "El servicio FTP utiliza el puerto 1023 para transferencia de datos.", "respuesta": false, "explicacion": "Usa el 20 y 21." }
+      ]
+    },
+    {
+      "id": "S",
+      "titulo": "Apartado S",
+      "subpreguntas": [
+        { "texto": "Un ADM es un dispositivo asociado a tecnologías Ethernet.", "respuesta": false, "explicacion": "Es de SDH." },
+        { "texto": "Un HUB dispone de dirección IP para gestionarlo.", "respuesta": false, "explicacion": "Es nivel 1." },
+        { "texto": "Las direcciones IP clásicas permiten una ampliación en el campo de direccionamiento de hasta 2 bits.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Se puede definir un subnetting para 7 subredes operativas.", "respuesta": true, "explicacion": "Verdadero." }
+      ]
+    },
+    {
+      "id": "T",
+      "titulo": "Apartado T",
+      "subpreguntas": [
+        { "texto": "QAM es un tipo de multiplexación.", "respuesta": false, "explicacion": "Es modulación." },
+        { "texto": "PCM es un tipo de multiplexación.", "respuesta": false, "explicacion": "Es digitalización/modulación." },
+        { "texto": "Se puede tener un Firewall y un router sobre la misma máquina operando correctamente.", "respuesta": true, "explicacion": "Muy común en routers domésticos y empresariales." },
+        { "texto": "Diseñar sin escalabilidad no es siempre posible.", "respuesta": true, "explicacion": "Marcado como verdadero." }
+      ]
+    }
+  ]
+}

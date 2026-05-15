@@ -1,230 +1,303 @@
-
-interface Pregunta {
+// --- 1. DEFINICIÓN DE INTERFACES ---
+interface PreguntaSuelta {
     id: number;
     texto: string;
     respuesta: boolean;
-    explicacion?: string;
+    explicacion: string;
     tipo: 'original' | 'ia';
 }
 
-interface RespuestaUsuario extends Pregunta {
-    eleccionUsuario: boolean;
-    esCorrecta: boolean;
+interface SubPregunta {
+    texto: string;
+    respuesta: boolean;
+    explicacion: string;
 }
 
+interface Bloque {
+    id: string;
+    titulo: string;
+    subpreguntas: SubPregunta[];
+}
 
-let preguntasOriginales: Pregunta[] = [];
-let preguntasIA: Pregunta[] = [];
-let seleccionadas: Pregunta[] = [];
+interface TestOficial {
+    id: string;
+    nombre: string;
+    apartados: Bloque[];
+}
+
+// --- 2. ESTADO GLOBAL ---
+let preguntasOriginales: PreguntaSuelta[] = [];
+let preguntasIA: PreguntaSuelta[] = [];
+let testOficiales: TestOficial[] = [];
+
+let seleccionSueltas: PreguntaSuelta[] = [];
+let seleccionBloques: Bloque[] = [];
+
 let indiceActual = 0;
-let resultados: RespuestaUsuario[] = [];
+let aciertosGlobales = 0;
+let respuestasBloqueUsuario: (boolean | null)[] = [];
 
 const appDiv = document.getElementById('app') as HTMLDivElement;
+const WATERMARK = `<p class="text-[10px] text-gray-300 mt-8 italic text-left">Hecho por Samuel Megolla Expósito</p>`;
 
-async function cargarDatos() {
+// Función global para salir del test
+(window as any).confirmarSalida = () => {
+    if (confirm("¿Estás seguro de que quieres salir del test? Se perderá el progreso actual.")) {
+        mostrarMenuPrincipal();
+    }
+};
+
+// --- 3. CARGA DE DATOS ---
+async function iniciarApp() {
     try {
-        const [resOrig, resIA] = await Promise.all([
+        const [resO, resIA, resT1, resT2, resT3] = await Promise.all([
             fetch('preguntas.json'),
-            fetch('preguntas_ia.json')
+            fetch('preguntas_ia.json'),
+            fetch('test_oficial_1.json'),
+            fetch('test_oficial_2.json'),
+            fetch('test_oficial_3.json')
         ]);
-        
-        preguntasOriginales = await resOrig.json();
+
+        preguntasOriginales = await resO.json();
         preguntasIA = await resIA.json();
-        
-        // Inyectamos el tipo a cada pregunta por seguridad
-        preguntasOriginales = preguntasOriginales.map(p => ({ ...p, tipo: 'original' }));
-        preguntasIA = preguntasIA.map(p => ({ ...p, tipo: 'ia' }));
-        
-        mostrarPantallaInicio();
+        testOficiales = [await resT1.json(), await resT2.json(), await resT3.json()];
+
+        mostrarMenuPrincipal();
     } catch (error) {
-        console.error("Error cargando preguntas:", error);
-        appDiv.innerHTML = `
-            <div class="bg-white p-8 rounded-xl shadow-lg text-center">
-                <p class="text-red-500 font-bold">Error al cargar las preguntas.</p>
-                <p class="text-sm text-gray-500">Asegúrate de que preguntas.json y preguntas_ia.json están en la carpeta public.</p>
-            </div>
-        `;
+        appDiv.innerHTML = `<div class="p-8 bg-white rounded-xl shadow-lg text-center">
+            <h1 class="text-red-500 font-bold">Error crítico al cargar archivos JSON</h1>
+            <p class="text-xs text-gray-500 mt-2">Verifica que todos los archivos .json estén en la carpeta /public</p>
+        </div>`;
     }
 }
 
-function mostrarPantallaInicio() {
+// --- 4. MENÚ PRINCIPAL ---
+function mostrarMenuPrincipal() {
     appDiv.innerHTML = `
-        <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md relative">
-            <h1 class="text-2xl font-bold mb-6 text-center text-blue-700">Quiz de Redes</h1>
+        <div class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-lg animate-in fade-in zoom-in duration-300">
+            <h1 class="text-3xl font-black mb-2 text-center text-blue-800 tracking-tighter uppercase">ULL REDES QUIZ</h1>
+            <p class="text-center text-gray-400 text-xs mb-8 font-bold italic">intenta no suspender anda</p>
             
-            <div class="space-y-4">
-                <div>
-                    <label class="block text-sm font-medium text-gray-700">Modo de estudio:</label>
-                    <select id="modo" class="w-full border p-2 rounded mt-1 bg-gray-50 outline-none focus:ring-2 focus:ring-blue-400">
-                        <option value="original">Solo Test Originales (${preguntasOriginales.length})</option>
-                        <option value="ia">Solo Generadas por IA (${preguntasIA.length})</option>
-                        <option value="mixto">Mezcla (Ambas)</option>
+            <div class="space-y-6">
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                    <h2 class="text-xs font-black text-slate-400 mb-3 uppercase tracking-widest">Modo Práctica (Sueltas)</h2>
+                    <select id="select-modo" class="w-full p-3 rounded-lg border-2 border-white bg-white shadow-sm mb-3 outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                        <option value="mixto">Mezcla (Original + IA)</option>
+                        <option value="original">Solo Originales</option>
+                        <option value="ia">Solo IA</option>
                     </select>
+                    <input type="number" id="cantidad" value="10" min="1" max="100" class="w-full p-3 rounded-lg border-2 border-white shadow-sm mb-3 outline-none text-sm">
+                    <button id="btn-practica" class="w-full bg-blue-600 text-white py-3 rounded-lg font-black hover:bg-blue-700 transition shadow-md">EMPEZAR PRÁCTICA</button>
                 </div>
 
-                <div>
-                    <label class="block text-sm font-medium text-gray-700">Número de preguntas:</label>
-                    <input type="number" id="cantidad" value="10" min="1" max="100"
-                           class="w-full border p-2 rounded mt-1 outline-none focus:ring-2 focus:ring-blue-400">
+                <div class="p-4 bg-purple-50 rounded-xl border border-purple-100">
+                    <h2 class="text-xs font-black text-purple-400 mb-3 uppercase tracking-widest">Exámenes Oficiales (Bloques)</h2>
+                    <div class="grid grid-cols-1 gap-2">
+                        ${testOficiales.map((t, i) => `
+                            <button onclick="cargarTestOficial(${i})" class="w-full bg-white text-purple-700 border-2 border-purple-200 py-3 rounded-lg font-bold hover:bg-purple-600 hover:text-white transition text-sm shadow-sm">
+                                ${t.nombre}
+                            </button>
+                        `).join('')}
+                    </div>
                 </div>
-
-                <button id="btn-comenzar" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition-colors shadow-md">
-                    Empezar Test
-                </button>
             </div>
-
-            <!-- MARCA DE AGUA -->
-            <p class="text-[10px] text-gray-300 mt-8 italic text-left">Hecho por Samuel Megolla Expósito</p>
+            ${WATERMARK}
         </div>
     `;
 
-    document.getElementById('btn-comenzar')?.addEventListener('click', () => {
-        const modo = (document.getElementById('modo') as HTMLSelectElement).value;
+    document.getElementById('btn-practica')?.addEventListener('click', () => {
+        const modo = (document.getElementById('select-modo') as HTMLSelectElement).value;
         const cant = parseInt((document.getElementById('cantidad') as HTMLInputElement).value);
-        comenzarTest(modo, cant);
+        iniciarModoPráctica(modo, cant);
     });
 }
 
-
-function comenzarTest(modo: string, cantidad: number) {
-    let pool: Pregunta[] = [];
-
+// --- 5. LÓGICA MODO PRÁCTICA (SUELTAS) ---
+function iniciarModoPráctica(modo: string, cant: number) {
+    let pool: PreguntaSuelta[] = [];
     if (modo === 'original') pool = [...preguntasOriginales];
     else if (modo === 'ia') pool = [...preguntasIA];
     else pool = [...preguntasOriginales, ...preguntasIA];
 
-    // Mezclar aleatoriamente y seleccionar N preguntas
-    seleccionadas = pool
-        .sort(() => 0.5 - Math.random())
-        .slice(0, Math.min(cantidad, pool.length));
-    
+    seleccionSueltas = pool.sort(() => 0.5 - Math.random()).slice(0, cant);
     indiceActual = 0;
-    resultados = [];
-    mostrarPregunta();
+    aciertosGlobales = 0;
+    renderPreguntaSuelta();
 }
 
-
-function mostrarPregunta() {
-    const p = seleccionadas[indiceActual];
-    const badgeStyle = p.tipo === 'original' 
-        ? 'bg-purple-100 text-purple-700 border-purple-200' 
-        : 'bg-blue-100 text-blue-700 border-blue-200';
-    const badgeText = p.tipo === 'original' ? 'Preguntas oficiales' : 'Preguntas gptazo';
-
+function renderPreguntaSuelta() {
+    const p = seleccionSueltas[indiceActual];
+    const badge = p.tipo === 'original' ? 'bg-blue-100 text-blue-600' : 'bg-green-100 text-green-600';
+    
     appDiv.innerHTML = `
-        <div id="card" class="bg-white p-8 rounded-xl shadow-lg w-full max-w-2xl text-center transition-all duration-300 border border-transparent">
+        <div id="card" class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-2xl text-center border-2 border-transparent transition-all relative animate-in fade-in slide-in-from-right-4">
             <div class="flex justify-between items-center mb-6">
-                <span class="text-[10px] font-bold px-2 py-1 rounded border ${badgeStyle}">${badgeText}</span>
-                <span class="text-sm text-gray-400 font-medium">Pregunta ${indiceActual + 1} de ${seleccionadas.length}</span>
-            </div>
-
-            <h2 class="text-xl font-semibold mb-8 text-gray-800 leading-snug">${p.texto}</h2>
-            
-            <div id="controles" class="flex gap-4">
-                <button id="btn-v" class="flex-1 bg-green-500 text-white py-4 rounded-xl hover:bg-green-600 font-bold transition-transform active:scale-95 shadow-sm">Verdadero</button>
-                <button id="btn-f" class="flex-1 bg-red-500 text-white py-4 rounded-xl hover:bg-red-600 font-bold transition-transform active:scale-95 shadow-sm">Falso</button>
-            </div>
-
-            <div id="feedback" class="hidden mt-6 p-6 rounded-xl text-left border animate-in fade-in zoom-in duration-300">
-                <p id="feedback-status" class="font-black text-xl mb-3"></p>
-                <div class="bg-white/50 p-4 rounded-lg border border-white/20">
-                    <p id="feedback-text" class="text-gray-700 leading-relaxed"></p>
+                <div class="flex items-center gap-4">
+                    <span class="text-xs font-bold text-gray-300 uppercase">${indiceActual + 1} / ${seleccionSueltas.length}</span>
+                    <button onclick="confirmarSalida()" class="text-[10px] font-black text-gray-300 hover:text-red-500 transition border border-gray-100 px-2 py-1 rounded hover:border-red-100">SALIR</button>
                 </div>
-                <button id="btn-siguiente" class="w-full mt-6 bg-gray-800 text-white py-3 rounded-xl font-bold hover:bg-black transition-colors shadow-lg">
-                    ${indiceActual + 1 === seleccionadas.length ? 'Finalizar y ver nota' : 'Siguiente Pregunta'}
-                </button>
             </div>
-
-            <!-- MARCA DE AGUA -->
-            <p class="text-[10px] text-gray-300 mt-8 italic text-left">Hecho por Samuel Megolla Expósito</p>
+            <h2 class="text-xl font-bold text-slate-800 mb-10 leading-tight">${p.texto}</h2>
+            <div id="controles" class="flex gap-4">
+                <button onclick="responderSuelta(true)" class="flex-1 bg-green-500 text-white py-4 rounded-xl font-black hover:bg-green-600 transition shadow-lg">VERDADERO</button>
+                <button onclick="responderSuelta(false)" class="flex-1 bg-red-500 text-white py-4 rounded-xl font-black hover:bg-red-600 transition shadow-lg">FALSO</button>
+            </div>
+            <div id="feedback" class="hidden mt-6 text-left p-5 rounded-xl border animate-in zoom-in duration-300">
+                <p id="f-status" class="font-black text-lg mb-2"></p>
+                <p id="f-text" class="text-sm text-gray-600 italic leading-relaxed"></p>
+                <button id="btn-next" class="w-full mt-6 bg-slate-800 text-white py-3 rounded-lg font-bold hover:bg-black transition shadow-md">SIGUIENTE</button>
+            </div>
+            ${WATERMARK}
         </div>
     `;
-
-    document.getElementById('btn-v')?.addEventListener('click', () => procesarRespuesta(true));
-    document.getElementById('btn-f')?.addEventListener('click', () => procesarRespuesta(false));
 }
 
-
-function procesarRespuesta(eleccion: boolean) {
-    const p = seleccionadas[indiceActual];
+(window as any).responderSuelta = (eleccion: boolean) => {
+    const p = seleccionSueltas[indiceActual];
     const esCorrecta = eleccion === p.respuesta;
-    resultados.push({ ...p, eleccionUsuario: eleccion, esCorrecta });
+    if (esCorrecta) aciertosGlobales++;
 
     const card = document.getElementById('card');
     const controles = document.getElementById('controles');
     const feedback = document.getElementById('feedback');
-    const fStatus = document.getElementById('feedback-status');
-    const fText = document.getElementById('feedback-text');
+    const fStatus = document.getElementById('f-status');
+    const fText = document.getElementById('f-text');
+    const btnNext = document.getElementById('btn-next');
 
-    if (controles && feedback && card && fStatus && fText) {
-        controles.classList.add('hidden');
-        feedback.classList.remove('hidden');
-        
-        if (esCorrecta) {
-            card.classList.add('ring-4', 'ring-green-400', 'bg-green-50');
-            fStatus.innerHTML = "¡Respuesta Correcta epstein";
-            fStatus.className = "font-black text-xl mb-3 text-green-700";
-        } else {
-            card.classList.add('ring-4', 'ring-red-400', 'bg-red-50');
-            fStatus.innerHTML = "Respuesta Incorrecta puto tonto";
-            fStatus.className = "font-black text-xl mb-3 text-red-700";
-        }
+    controles?.classList.add('hidden');
+    feedback?.classList.remove('hidden');
 
-        fText.innerHTML = `<span class="block text-xs uppercase font-bold text-gray-400 mb-1">Explicación técnica:</span> ${p.explicacion || 'No hay una explicación detallada para esta pregunta.'}`;
-        
-        document.getElementById('btn-siguiente')?.addEventListener('click', () => {
-            if (indiceActual + 1 < seleccionadas.length) {
-                indiceActual++;
-                mostrarPregunta();
-            } else {
-                mostrarResultados();
-            }
-        });
+    if (esCorrecta) {
+        card?.classList.add('ring-4', 'ring-green-400', 'bg-green-50');
+        fStatus!.innerHTML = "✅ ¡CORRECTO!";
+        fStatus!.className = "font-black text-lg mb-2 text-green-700";
+    } else {
+        card?.classList.add('ring-4', 'ring-red-400', 'bg-red-50');
+        fStatus!.innerHTML = "❌ FALLASTE";
+        fStatus!.className = "font-black text-lg mb-2 text-red-700";
     }
-}
+    fText!.innerHTML = `<strong>Respuesta correcta: ${p.respuesta ? 'Verdadero' : 'Falso'}.</strong><br>${p.explicacion}`;
 
-function mostrarResultados() {
-    const aciertos = resultados.filter(r => r.esCorrecta).length;
-    const nota = ((aciertos / resultados.length) * 10).toFixed(2);
-    const esAprobado = Number(nota) >= 5;
+    btnNext?.addEventListener('click', () => {
+        if (indiceActual + 1 < seleccionSueltas.length) {
+            indiceActual++;
+            renderPreguntaSuelta();
+        } else {
+            mostrarResultadosFinales(aciertosGlobales, seleccionSueltas.length);
+        }
+    });
+};
+
+// --- 6. LÓGICA MODO TEST OFICIAL (BLOQUES) ---
+(window as any).cargarTestOficial = (idx: number) => {
+    const test = testOficiales[idx];
+    seleccionBloques = [...test.apartados];
+    indiceActual = 0;
+    aciertosGlobales = 0;
+    renderBloqueOficial();
+};
+
+function renderBloqueOficial() {
+    const b = seleccionBloques[indiceActual];
+    respuestasBloqueUsuario = b.subpreguntas.map(() => null);
 
     appDiv.innerHTML = `
-        <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-3xl">
-            <div class="text-center mb-10">
-                <h2 class="text-5xl font-black mb-2 ${esAprobado ? 'text-green-600' : 'text-red-600'}">${nota}</h2>
-                <p class="text-gray-500 font-medium italic">Has acertado ${aciertos} de ${resultados.length} preguntas</p>
+        <div class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-4xl animate-in fade-in slide-in-from-bottom-4 duration-500 relative">
+            <div class="flex justify-between items-center mb-6 border-b pb-4">
+                <span class="text-[10px] font-black bg-purple-100 text-purple-700 px-3 py-1 rounded-full uppercase tracking-widest">Test Oficial</span>
+                <div class="flex items-center gap-4">
+                    <span class="text-xs font-bold text-gray-400 uppercase">Apartado ${indiceActual + 1} / ${seleccionBloques.length}</span>
+                    <button onclick="confirmarSalida()" class="text-[10px] font-black text-gray-300 hover:text-red-500 transition border border-gray-100 px-2 py-1 rounded hover:border-red-100">SALIR</button>
+                </div>
             </div>
-            
-            <h3 class="font-bold text-gray-400 uppercase text-xs tracking-widest mb-4">Revisión del test</h3>
-            <div class="space-y-4 max-h-[50vh] overflow-y-auto pr-2 custom-scrollbar">
-                ${resultados.map(r => `
-                    <div class="p-5 rounded-xl border-l-8 ${r.esCorrecta ? 'bg-green-50 border-green-500' : 'bg-red-50 border-red-500'}">
-                        <div class="flex justify-between items-start mb-2">
-                            <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded bg-white/50 text-gray-500 border border-black/5">${r.tipo}</span>
-                            <span class="text-[10px] font-bold ${r.esCorrecta ? 'text-green-600' : 'text-red-600'}">${r.esCorrecta ? 'ACIERTO' : 'FALLO'}</span>
+            <h2 class="text-lg font-black text-gray-800 mb-8 bg-slate-50 p-4 rounded-xl border-l-4 border-purple-600">${b.titulo}</h2>
+
+            <div class="space-y-8">
+                ${b.subpreguntas.map((sub, i) => `
+                    <div class="border-b border-slate-50 pb-6">
+                        <p class="text-gray-700 font-medium mb-3 text-sm">${i + 1}. ${sub.texto}</p>
+                        <div class="flex gap-2" id="btns-${i}">
+                            <button onclick="seleccionarSub(${i}, true)" id="b-${i}-v" class="flex-1 py-2 border-2 border-slate-100 rounded-lg font-black text-xs hover:bg-slate-50 transition">V</button>
+                            <button onclick="seleccionarSub(${i}, false)" id="b-${i}-f" class="flex-1 py-2 border-2 border-slate-100 rounded-lg font-black text-xs hover:bg-slate-50 transition">F</button>
                         </div>
-                        <p class="font-bold text-gray-800 mb-3">${r.texto}</p>
-                        <div class="grid grid-cols-2 gap-2 mb-3">
-                            <div class="text-[10px] bg-white/60 p-2 rounded"><strong>Tu respuesta:</strong> ${r.eleccionUsuario ? 'Verdadero' : 'Falso'}</div>
-                            <div class="text-[10px] bg-white/60 p-2 rounded"><strong>Correcta:</strong> ${r.respuesta ? 'Verdadero' : 'Falso'}</div>
-                        </div>
-                        <p class="text-xs text-gray-600 leading-relaxed bg-white/30 p-3 rounded-lg italic">
-                            ${r.explicacion}
-                        </p>
+                        <div id="feed-${i}" class="hidden mt-3 p-3 rounded-lg border text-[11px] leading-relaxed animate-in zoom-in duration-300 italic text-gray-500"></div>
                     </div>
                 `).join('')}
             </div>
 
-            <button id="btn-reiniciar" class="mt-10 w-full bg-blue-600 text-white py-4 rounded-2xl font-black hover:bg-blue-700 transition-all shadow-lg active:scale-95">
-                VOLVER
-            </button>
-
-            <!-- MARCA DE AGUA -->
-            <p class="text-[10px] text-gray-300 mt-8 italic text-left">Hecho por Samuel Megolla Expósito</p>
+            <button id="btn-verificar" disabled class="w-full mt-10 bg-purple-600 text-white py-4 rounded-xl font-black opacity-30 cursor-not-allowed shadow-lg transition-all">VERIFICAR APARTADO</button>
+            ${WATERMARK}
         </div>
     `;
-    document.getElementById('btn-reiniciar')?.addEventListener('click', mostrarPantallaInicio);
+
+    document.getElementById('btn-verificar')?.addEventListener('click', verificarBloqueActual);
 }
 
+(window as any).seleccionarSub = (idx: number, val: boolean) => {
+    respuestasBloqueUsuario[idx] = val;
+    const bV = document.getElementById(`b-${idx}-v`);
+    const bF = document.getElementById(`b-${idx}-f`);
+    
+    [bV, bF].forEach(b => b?.classList.remove('bg-green-600', 'bg-red-600', 'text-white', 'border-transparent'));
+    if (val) bV?.classList.add('bg-green-600', 'text-white', 'border-transparent');
+    else bF?.classList.add('bg-red-600', 'text-white', 'border-transparent');
 
-cargarDatos();
+    const btnMain = document.getElementById('btn-verificar') as HTMLButtonElement;
+    if (respuestasBloqueUsuario.every(r => r !== null)) {
+        btnMain.disabled = false;
+        btnMain.classList.remove('opacity-30', 'cursor-not-allowed');
+    }
+};
+
+function verificarBloqueActual() {
+    const b = seleccionBloques[indiceActual];
+    let todoCorrecto = true;
+
+    b.subpreguntas.forEach((sub, i) => {
+        const ok = respuestasBloqueUsuario[i] === sub.respuesta;
+        if (!ok) todoCorrecto = false;
+
+        const f = document.getElementById(`feed-${i}`);
+        const g = document.getElementById(`btns-${i}`);
+        if (f && g) {
+            f.classList.remove('hidden');
+            f.classList.add(ok ? 'bg-green-50' : 'bg-red-50', ok ? 'border-green-100' : 'border-red-100');
+            f.innerHTML = `<strong>${ok ? '✅' : '❌'} Respuesta: ${sub.respuesta ? 'V' : 'F'}</strong><br>${sub.explicacion}`;
+            g.classList.add('pointer-events-none', 'opacity-40');
+        }
+    });
+
+    if (todoCorrecto) aciertosGlobales++;
+
+    const btn = document.getElementById('btn-verificar') as HTMLButtonElement;
+    btn.innerHTML = todoCorrecto ? "✨ ¡APARTADO CORRECTO! CONTINUAR" : "❌ APARTADO FALLIDO - CONTINUAR";
+    btn.className = `w-full mt-10 py-4 rounded-xl font-black text-white shadow-xl ${todoCorrecto ? 'bg-green-600' : 'bg-red-600'}`;
+    
+    btn.onclick = () => {
+        if (indiceActual + 1 < seleccionBloques.length) {
+            indiceActual++;
+            renderBloqueOficial();
+        } else {
+            mostrarResultadosFinales(aciertosGlobales, seleccionBloques.length);
+        }
+    };
+}
+
+// --- 7. RESULTADOS ---
+function mostrarResultadosFinales(puntos: number, total: number) {
+    const nota = ((puntos / total) * 10).toFixed(2);
+    const aprobado = Number(nota) >= 5;
+
+    appDiv.innerHTML = `
+        <div class="bg-white p-10 rounded-3xl shadow-2xl w-full max-w-md text-center animate-in fade-in zoom-in duration-500">
+            <h2 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Nota Final</h2>
+            <div class="text-8xl font-black mb-4 ${aprobado ? 'text-green-600' : 'text-red-600'}">${nota}</div>
+            <p class="text-gray-500 font-bold mb-10 uppercase text-sm italic">Has superado ${puntos} de ${total}</p>
+            <button onclick="location.reload()" class="w-full bg-slate-900 text-white py-4 rounded-2xl font-black hover:scale-105 transition shadow-lg active:scale-95">VOLVER AL MENÚ</button>
+            ${WATERMARK}
+        </div>
+    `;
+}
+
+// --- 8. INICIO ---
+iniciarApp();

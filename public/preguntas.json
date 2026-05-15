@@ -3,660 +3,660 @@
     "id": 1,
     "texto": "ATM es un protocolo exclusivo de nivel 3.",
     "respuesta": false,
-    "explicacion": "ATM es una tecnología de nivel 2 (Enlace) basada en celdas."
+    "explicacion": "ATM es una tecnología de conmutación de celdas que opera principalmente en el nivel 2 (Enlace de datos)."
   },
   {
     "id": 2,
     "texto": "Es posible multiplexar la comunicación a nivel de transporte.",
     "respuesta": true,
-    "explicacion": "Confirmado: Se realiza mediante el uso de puertos."
+    "explicacion": "El nivel de transporte permite que múltiples aplicaciones compartan la misma conexión mediante el uso de puertos (multiplexación)."
   },
   {
     "id": 3,
     "texto": "El nivel de transporte no controla errores.",
     "respuesta": false,
-    "explicacion": "Falso. Capas como TCP sí realizan control de errores."
+    "explicacion": "Protocolos como TCP realizan control de errores estricto mediante sumas de comprobación (checksum) y retransmisiones."
   },
   {
     "id": 4,
     "texto": "Los niveles 2 y 3 han de estar siempre presentes en una comunicación.",
     "respuesta": true,
-    "explicacion": "Verdadera según el examen oficial de mayo 2023."
+    "explicacion": "Para el direccionamiento físico (MAC) y el encaminamiento lógico (IP) en redes modernas, ambos niveles son imprescindibles."
   },
   {
     "id": 5,
     "texto": "Una MAN no puede ser parte de una WAN.",
     "respuesta": false,
-    "explicacion": "Las MAN suelen estar integradas dentro de redes WAN."
+    "explicacion": "Una Red de Área Metropolitana (MAN) es a menudo un nodo o componente dentro de una Red de Área Amplia (WAN)."
   },
   {
     "id": 6,
     "texto": "En FTTH se utilizan siempre dos fibras ópticas.",
     "respuesta": false,
-    "explicacion": "Normalmente se usa una sola fibra con WDM para bidireccionalidad."
+    "explicacion": "Se suele usar una única fibra empleando WDM (división por longitud de onda) para separar el tráfico de subida y bajada."
   },
   {
     "id": 7,
     "texto": "FTTH emplea componentes ópticos especiales como multiplexores y desmultiplexores.",
     "respuesta": true,
-    "explicacion": "Marcado como verdadero en el apartado I de la solución oficial."
+    "explicacion": "Son necesarios para combinar o separar las distintas señales de luz (longitudes de onda) en la misma fibra."
   },
   {
     "id": 8,
     "texto": "En FTTH, la fibra se extiende hasta cada hogar (topología punto a punto).",
     "respuesta": true,
-    "explicacion": "Verdadero según el apartado II de la solución."
+    "explicacion": "A diferencia de HFC, en FTTH la terminación óptica llega directamente al interior del domicilio del abonado."
   },
   {
     "id": 9,
     "texto": "GPON comparte el ancho de banda entre múltiples usuarios usando división de tiempo (TDM).",
     "respuesta": true,
-    "explicacion": "Verdadero según la solución oficial."
+    "explicacion": "GPON es una red punto a multipunto donde el tiempo de emisión se reparte entre los usuarios para evitar colisiones."
   },
   {
     "id": 10,
     "texto": "GPON es una tecnología específica utilizada en la implementación de redes FTTH.",
     "respuesta": true,
-    "explicacion": "Verdadero. GPON es el estándar más usado en FTTH."
+    "explicacion": "GPON (Gigabit Passive Optical Network) es el estándar predominante de nivel 2 para desplegar fibra hasta el hogar."
   },
   {
     "id": 11,
     "texto": "ATM puede transportar datagramas.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado III, punto 4)."
+    "explicacion": "Mediante las Capas de Adaptación ATM (AAL), es posible encapsular paquetes IP (datagramas) sobre celdas ATM."
   },
   {
     "id": 12,
     "texto": "ATM segmenta y transmite datos en forma de celdas a través de una red.",
     "respuesta": true,
-    "explicacion": "Es la definición fundamental de ATM."
+    "explicacion": "ATM utiliza celdas de tamaño fijo (53 bytes) para garantizar retardos predecibles en la transmisión."
   },
   {
     "id": 13,
     "texto": "SDH es una tecnología de multiplexación y transmisión sincronizada por fibra óptica.",
     "respuesta": true,
-    "explicacion": "Confirmado en el apartado IV de la solución."
+    "explicacion": "SDH es un estándar de transporte físico que utiliza un reloj común para sincronizar todas las transmisiones de la red."
   },
   {
     "id": 14,
     "texto": "SDH comprime los datos para facilitar su almacenamiento.",
     "respuesta": false,
-    "explicacion": "Falso. SDH es un protocolo de transporte, no de compresión."
+    "explicacion": "SDH es un protocolo de transporte de capa física, no realiza compresión de datos; los transmite de forma transparente."
   },
   {
     "id": 15,
     "texto": "La tecnología WIFI 6 (802.11ax) proporciona una mayor eficiencia energética que versiones anteriores.",
     "respuesta": true,
-    "explicacion": "Confirmado en el apartado V de la solución (TWT - Target Wake Time)."
+    "explicacion": "Introduce 'Target Wake Time' (TWT), que permite a los dispositivos acordar cuándo despertar para transmitir, ahorrando batería."
   },
   {
     "id": 16,
     "texto": "MPLS se desarrolló como una tecnología de enrutamiento basada en etiquetas.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VI, punto 2)."
+    "explicacion": "Permite el reenvío de paquetes basado en etiquetas cortas en lugar de buscar en tablas de rutas complejas de nivel 3."
   },
   {
     "id": 17,
     "texto": "Los paquetes ATM se pueden encapsular y transmitir utilizando MPLS.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VI, punto 4)."
+    "explicacion": "MPLS permite crear túneles para transportar casi cualquier tráfico de nivel 2, incluyendo celdas ATM."
   },
   {
     "id": 18,
     "texto": "ATM ofrece velocidades de transmisión variables y se adapta al ancho de banda.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VII, punto 2)."
+    "explicacion": "Permite definir categorías de servicio (CBR, VBR, UBR) para adaptarse a las necesidades de cada tipo de tráfico."
   },
   {
     "id": 19,
     "texto": "SDH ofrece velocidades síncronas predefinidas como STM-1, STM-4.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VII, punto 3)."
+    "explicacion": "Define una jerarquía rígida (STM-1 a 155 Mbps, STM-4 a 622 Mbps, etc.) basada en multiplexación síncrona."
   },
   {
     "id": 20,
     "texto": "Detectar y corregir errores es una función principal del nivel de enlace.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VIII, punto 3)."
+    "explicacion": "El nivel de enlace utiliza campos como el CRC en la trama para verificar la integridad de los datos entre nodos adyacentes."
   },
   {
     "id": 21,
     "texto": "Gestionar el flujo de datos entre nodos adyacentes es función del nivel de enlace.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado VIII, punto 6)."
+    "explicacion": "El control de flujo impide que un emisor rápido sature a un receptor lento en un mismo enlace físico."
   },
   {
     "id": 22,
     "texto": "En un diseño de red se ha de priorizar la simplicidad y la escalabilidad.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado XI, punto 3)."
+    "explicacion": "Un diseño simple reduce errores y costes, mientras que la escalabilidad permite el crecimiento futuro sin rediseñar la red."
   },
   {
     "id": 23,
     "texto": "En un diseño de red se deben considerar los requisitos de ancho de banda.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado XI, punto 6)."
+    "explicacion": "Es fundamental dimensionar los enlaces para evitar cuellos de botella según el tráfico esperado de las aplicaciones."
   },
   {
     "id": 24,
     "texto": "La arquitectura de tres niveles (acceso, distribución, core) proporciona escalabilidad.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado X, punto 1)."
+    "explicacion": "Permite añadir nuevos dispositivos en una capa sin afectar significativamente al rendimiento o configuración de las otras."
   },
   {
     "id": 25,
     "texto": "La arquitectura de tres niveles facilita la gestión y administración.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado X, punto 5)."
+    "explicacion": "Al segmentar la red en funciones claras, es más sencillo localizar fallos y aplicar políticas de seguridad."
   },
   {
     "id": 26,
     "texto": "Los circuitos virtuales no utilizan siempre una vía de transmisión dedicada.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado A, solución PDF 2)."
+    "explicacion": "A diferencia de la conmutación de circuitos física, los circuitos virtuales comparten el medio físico mediante multiplexación lógica."
   },
   {
     "id": 27,
     "texto": "Se utilizan números de secuencia en el modelo de datagrama.",
     "respuesta": true,
-    "explicacion": "OJO: Marcado como verdadero por el profesor en la solución oficial."
+    "explicacion": "Aunque el datagrama es independiente, se pueden incluir números de secuencia en la cabecera para ayudar al reensamblado en capas superiores."
   },
   {
     "id": 28,
-    "texto": "Seguridad e interoperabilidad están relacionadas de forma inversa.",
+    "texto": "Seguridad e interoperabilidad en redes están relacionadas de forma inversa.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección A, punto 6)."
+    "explicacion": "Cuanto más abierta y compatible es una red para conectar distintos sistemas, más difícil es cerrarla completamente a ataques externos."
   },
   {
     "id": 29,
     "texto": "Las redes tipo 802.3 permiten topología en estrella.",
     "respuesta": true,
-    "explicacion": "Confirmado en la solución oficial."
+    "explicacion": "Ethernet evolucionó del bus original a la estrella mediante el uso de hubs y posteriormente conmutadores (switches)."
   },
   {
     "id": 30,
     "texto": "QAM, PCM y MCM son tipos de modulación.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección C, soluciones oficiales)."
+    "explicacion": "Son técnicas para codificar información en una onda portadora (amplitud/fase, pulsos o múltiples portadoras)."
   },
   {
     "id": 31,
     "texto": "Es posible utilizar TCP/IP sobre ATM y sobre 802.11.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección D, soluciones 1 y 2)."
+    "explicacion": "TCP/IP es independiente de la capa de enlace; puede correr sobre fibra (ATM) o sobre aire (WiFi)."
   },
   {
     "id": 32,
     "texto": "Las redes ATM permiten topología en estrella.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección E, punto 5)."
+    "explicacion": "ATM se basa en conmutadores centrales a los que se conectan los nodos, formando una estrella lógica y física."
   },
   {
     "id": 33,
     "texto": "Gigabit Ethernet puede transmitir video multicast.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección E, punto 6)."
+    "explicacion": "Ethernet soporta direccionamiento multicast, permitiendo enviar un flujo de vídeo a múltiples receptores eficientemente."
   },
   {
     "id": 34,
     "texto": "La carga de una red no depende del método de acceso empleado.",
     "respuesta": false,
-    "explicacion": "Falso. La carga SÍ depende del método de acceso."
+    "explicacion": "El método de acceso (como CSMA/CD frente a paso de testigo) determina cómo se gestionan las colisiones y la saturación bajo carga."
   },
   {
     "id": 35,
     "texto": "Es posible multiplexar la comunicación a nivel de sesión.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección G, punto 3)."
+    "explicacion": "El nivel de sesión permite gestionar múltiples diálogos o sesiones de usuario sobre una misma conexión de transporte."
   },
   {
     "id": 36,
     "texto": "El nivel 4 no ha de estar siempre presente en una comunicación.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección G, punto 6)."
+    "explicacion": "Existen protocolos de gestión de red o control que envían datos directamente sobre IP (L3) o incluso sobre Ethernet (L2)."
   },
   {
     "id": 37,
     "texto": "La transferencia entre ordenadores no depende de la topología física.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección H, punto 6)."
+    "explicacion": "Gracias a las capas de abstracción, dos ordenadores se comunican igual si están en bus, estrella o anillo físico."
   },
   {
     "id": 38,
     "texto": "Es posible realizar broadcast en redes 802.4.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección I, punto 1)."
+    "explicacion": "La norma 802.4 (Token Bus) permite el envío de tramas a todas las estaciones del bus."
   },
   {
     "id": 39,
     "texto": "Es posible obtener concurrencia en redes 802.3.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección I, punto 6)."
+    "explicacion": "El uso de microsegmentación con switches permite que múltiples pares de nodos transmitan al mismo tiempo sin colisiones."
   },
   {
     "id": 40,
     "texto": "La telefonía IP no siempre es rentable para la organización.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 1)."
+    "explicacion": "Depende de los costes de implementación, licencias y si la infraestructura de red actual soporta el tráfico de voz con calidad."
   },
   {
     "id": 41,
     "texto": "Es posible combinar telefonía IP con voz convencional en una corporación.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 7)."
+    "explicacion": "Mediante Gateways se puede interconectar una centralita IP con la red telefónica pública tradicional (PSTN)."
   },
   {
     "id": 42,
     "texto": "Un bridge trabaja de forma más eficiente que un router.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 6 - Contexto de Nivel 2)."
+    "explicacion": "Al operar solo en nivel 2, el bridge procesa las tramas mucho más rápido que un router, que debe analizar cabeceras de red complejas."
   },
   {
     "id": 43,
     "texto": "Las redes troncales de cable utilizan combinaciones de fibra y coaxial (HFC).",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección D, punto 1)."
+    "explicacion": "La arquitectura HFC usa fibra para el transporte principal y coaxial para la distribución final al usuario."
   },
   {
     "id": 44,
     "texto": "Frame Relay permite enlaces por encima de 2 Mbps.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección G, punto 2)."
+    "explicacion": "Frame Relay es escalable y puede alcanzar velocidades de T3 (45 Mbps) o superiores."
   },
   {
     "id": 45,
     "texto": "Un Proxy es un tipo de Firewall.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección P, punto 2)."
+    "explicacion": "Un proxy actúa como firewall de nivel de aplicación al inspeccionar y filtrar el contenido de las peticiones web."
   },
   {
     "id": 46,
     "texto": "El servicio DHCP puede ejecutarse sobre una máquina con DNS.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección Q, punto 3)."
+    "explicacion": "Es una configuración estándar en servidores de red; un mismo sistema operativo puede ofrecer múltiples servicios."
   },
   {
     "id": 47,
     "texto": "Se puede definir un subnetting para 7 subredes operativas.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección S, punto 4)."
+    "explicacion": "Es posible dividiendo el espacio de direcciones mediante el uso de 3 bits de máscara (que permiten hasta 8 subredes)."
   },
   {
     "id": 48,
     "texto": "Se puede tener un Firewall y un router sobre la misma máquina.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección T, punto 3)."
+    "explicacion": "Casi todos los routers comerciales modernos integran funciones de firewall por software o hardware."
   },
   {
     "id": 49,
     "texto": "Diseñar sin escalabilidad no es siempre posible.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección T, punto 4)."
+    "explicacion": "En entornos profesionales, ignorar la escalabilidad lleva al colapso técnico prematuro de la infraestructura."
   },
   {
     "id": 50,
     "texto": "ATM es una tecnología de transporte que segmenta datos en celdas.",
     "respuesta": true,
-    "explicacion": "Definición oficial marcada en examen."
+    "explicacion": "ATM trocea cualquier dato en unidades fijas de 53 bytes para facilitar la conmutación rápida en hardware."
   },
   {
     "id": 51,
     "texto": "IP es un protocolo de nivel 4.",
     "respuesta": false,
-    "explicacion": "Falso. IP es nivel 3."
+    "explicacion": "El protocolo IP es el estándar del nivel 3 (Red) del modelo OSI."
   },
   {
     "id": 52,
     "texto": "Un Protocol Spoof es más eficiente que un Gateway.",
     "respuesta": true,
-    "explicacion": "Verdadero (Apartado L, solución oficial)."
+    "explicacion": "El spoofing evita el tráfico de confirmaciones en enlaces lentos, mejorando el rendimiento frente a un gateway tradicional."
   },
   {
     "id": 53,
     "texto": "No se tarda lo mismo en transmitir 1KB a 128Kbps que 500 bits a 64Kbps.",
     "respuesta": true,
-    "explicacion": "Verdadero según cálculo de tiempos en apartado M."
+    "explicacion": "El cálculo de (Tamaño / Velocidad) arroja resultados distintos para ambos casos."
   },
   {
     "id": 54,
     "texto": "Las redes de cable pueden utilizar cobre y fibra.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección N, punto 1)."
+    "explicacion": "Las redes HFC utilizan ambos medios físicos para equilibrar coste y ancho de banda."
   },
   {
     "id": 55,
     "texto": "En un anillo estándar el retardo es proporcional al número de nodos activos.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección O, punto 1)."
+    "explicacion": "Cada nodo debe regenerar la señal o esperar el testigo, lo que añade un retardo acumulativo por cada equipo en la red."
   },
   {
     "id": 56,
     "texto": "Es posible conectar un servidor al lado de un bridge si hay estaciones sin disco.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección O, punto 3)."
+    "explicacion": "El bridge permite la comunicación transparente de nivel 2 necesaria para el arranque remoto de terminales tontos."
   },
   {
     "id": 57,
     "texto": "Un NAT puede ser una funcionalidad de un Firewall.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección P, punto 3)."
+    "explicacion": "La traducción de direcciones (NAT) se implementa frecuentemente dentro de los firewalls para ocultar la red interna."
   },
   {
     "id": 58,
     "texto": "Un router puede que no tenga direcciones lógicas.",
     "respuesta": false,
-    "explicacion": "Falso. Los routers requieren IPs para encaminar."
+    "explicacion": "Por definición, un router necesita direcciones IP (lógicas) en cada interfaz para poder tomar decisiones de encaminamiento."
   },
   {
     "id": 59,
     "texto": "Un router puede que no tenga direcciones físicas.",
     "respuesta": true,
-    "explicacion": "Verdadero en interfaces seriales (punto a punto)."
+    "explicacion": "En interfaces serie punto a punto (PPP), no se requiere direccionamiento MAC; el destino es siempre el otro extremo."
   },
   {
     "id": 60,
     "texto": "Un SWITCH es un dispositivo asociado a tecnologías Ethernet.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección S, punto 1)."
+    "explicacion": "Aunque existen switches para otras tecnologías, el término se estandarizó con los conmutadores de tramas Ethernet."
   },
   {
     "id": 61,
     "texto": "La carga de una red depende de la topología.",
     "respuesta": true,
-    "explicacion": "Confirmado en sección B."
+    "explicacion": "La forma en que se conectan los nodos determina los puntos donde el tráfico puede congestionarse."
   },
   {
     "id": 62,
     "texto": "La carga de una red depende del número de nodos activos.",
     "respuesta": true,
-    "explicacion": "Confirmado en sección B."
+    "explicacion": "A más equipos transmitiendo datos simultáneamente, mayor es el consumo del ancho de banda total disponible."
   },
   {
     "id": 63,
     "texto": "ATM tiene una limitación de distancia debido a su protocolo.",
     "respuesta": true,
-    "explicacion": "Confirmado en sección F."
+    "explicacion": "Los retardos de propagación excesivos impedirían cumplir con las estrictas garantías de calidad de servicio (QoS) de ATM."
   },
   {
     "id": 64,
     "texto": "Se puede encapsular IP sobre X.25.",
     "respuesta": true,
-    "explicacion": "Confirmado en sección R."
+    "explicacion": "Existen estándares (RFC 1356) para transportar paquetes IP sobre las redes de conmutación de paquetes X.25."
   },
   {
     "id": 65,
     "texto": "El diseño de las redes de voz es jerárquico.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 3)."
+    "explicacion": "La red telefónica tradicional utiliza una jerarquía de centrales (locales, primarias, secundarias) para el enrutamiento de llamadas."
   },
   {
     "id": 66,
     "texto": "Un bridge trabaja más rápido que un switch de nivel 3.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 5)."
+    "explicacion": "Un bridge es más simple; el switch de nivel 3 debe realizar funciones de router, lo que añade latencia de procesamiento."
   },
   {
     "id": 67,
     "texto": "ADSL utiliza conmutación de circuito virtual conmutado.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección E, punto 3)."
+    "explicacion": "Las conexiones ADSL suelen establecer circuitos virtuales ATM (SVC o PVC) sobre la línea de cobre."
   },
   {
     "id": 68,
     "texto": "Las direcciones MAC dependen de las direcciones físicas.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección D, punto 4)."
+    "explicacion": "La dirección MAC es, por definición, la dirección física grabada en el hardware de la tarjeta de red."
   },
   {
     "id": 69,
     "texto": "SONET/SDH se definen exclusivamente para fibra óptica.",
     "respuesta": true,
-    "explicacion": "Verdadero (Las opciones de cobre son falsas en el test)."
+    "explicacion": "Son estándares diseñados para optimizar la transmisión de datos a velocidades de luz en medios ópticos."
   },
   {
     "id": 70,
     "texto": "Una MAN puede ser una evolución de una LAN.",
     "respuesta": false,
-    "explicacion": "Falso en el test original (Apartado G)."
+    "explicacion": "Una MAN es una categoría de red diseñada para un ámbito geográfico distinto, no una simple ampliación de una red local."
   },
   {
     "id": 71,
     "texto": "ATM es un protocolo de nivel 4.",
     "respuesta": false,
-    "explicacion": "Falso. ATM es nivel 2."
+    "explicacion": "ATM es un protocolo de nivel 2 (Enlace), con algunas funciones de nivel 3."
   },
   {
     "id": 72,
     "texto": "PCM es un tipo de multiplexación.",
     "respuesta": false,
-    "explicacion": "Falso. PCM es modulación."
+    "explicacion": "PCM es una técnica de modulación utilizada para convertir señales analógicas en digitales."
   },
   {
     "id": 73,
     "texto": "QAM es un tipo de multiplexación.",
     "respuesta": false,
-    "explicacion": "Falso. QAM es modulación."
+    "explicacion": "QAM es un tipo de modulación que combina cambios en amplitud y fase de la señal portadora."
   },
   {
     "id": 74,
     "texto": "Un acceso básico RDSI incluye un canal E2.",
     "respuesta": false,
-    "explicacion": "Falso. RDSI BRI es 2B+D."
+    "explicacion": "El acceso básico (BRI) consiste en 2 canales B de 64 kbps y 1 canal D de 16 kbps."
   },
   {
     "id": 75,
     "texto": "El overhead depende del protocolo de acceso al medio.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección H, punto 1)."
+    "explicacion": "Protocolos como Ethernet añaden cabeceras y preámbulos que restan capacidad útil a la transmisión de datos."
   },
   {
     "id": 76,
     "texto": "La carga de una red y el overhead están relacionados de forma inversa.",
     "respuesta": false,
-    "explicacion": "Falso en las soluciones oficiales."
+    "explicacion": "A menudo, a mayor carga hay más colisiones y retransmisiones, lo que aumenta el overhead."
   },
   {
     "id": 77,
     "texto": "IP v4 es un protocolo con QoS.",
     "respuesta": false,
-    "explicacion": "Falso. IPv4 es best-effort."
+    "explicacion": "IPv4 es un protocolo de 'mejor esfuerzo' (best-effort); no garantiza calidad de servicio nativa como ATM."
   },
   {
     "id": 78,
     "texto": "El nivel de transporte está limitado por la longitud del datagrama.",
     "respuesta": false,
-    "explicacion": "Falso."
+    "explicacion": "El nivel de transporte puede segmentar los datos en múltiples unidades para adaptarse a la red."
   },
   {
     "id": 79,
     "texto": "La carga de una red es directamente proporcional al número de nodos activos.",
     "respuesta": false,
-    "explicacion": "Falso en el examen oficial."
+    "explicacion": "La relación no es lineal; depende del tráfico generado por cada nodo y de la eficiencia del protocolo de acceso."
   },
   {
     "id": 80,
     "texto": "Para una red SDH los tiempos de espera son bajos en condiciones de baja carga.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección I, punto 4)."
+    "explicacion": "La naturaleza síncrona de SDH garantiza ranuras de tiempo fijas y retardos mínimos."
   },
   {
     "id": 81,
     "texto": "Un b-router trabaja más rápido que un router.",
     "respuesta": true,
-    "explicacion": "Verdadero (Sección J, punto 4)."
+    "explicacion": "Un b-router (bridge-router) puede puentear tramas de nivel 2 sin procesarlas como nivel 3, ganando velocidad."
   },
   {
     "id": 82,
     "texto": "RDSI es un protocolo de nivel 4.",
     "respuesta": false,
-    "explicacion": "Falso."
+    "explicacion": "RDSI abarca los niveles 1, 2 y 3 del modelo OSI para la gestión de llamadas y datos."
   },
   {
     "id": 83,
     "texto": "Las redes de cable no están estandarizadas.",
     "respuesta": false,
-    "explicacion": "Falso (DOCSIS)."
+    "explicacion": "Las redes de cable están estandarizadas mundialmente bajo la norma DOCSIS."
   },
   {
     "id": 84,
     "texto": "ICMP es un protocolo de nivel 4.",
     "respuesta": false,
-    "explicacion": "Falso. Es nivel 3."
+    "explicacion": "ICMP es un protocolo de control que opera en el nivel 3 (Red)."
   },
   {
     "id": 85,
     "texto": "El servicio FTP utiliza el puerto 1023.",
     "respuesta": false,
-    "explicacion": "Falso. Usa 20 y 21."
+    "explicacion": "FTP utiliza el puerto 21 para control y el puerto 20 para la transferencia de datos."
   },
   {
     "id": 86,
     "texto": "Un HUB dispone de dirección IP para gestionarlo.",
     "respuesta": false,
-    "explicacion": "Falso. Los Hubs son nivel 1."
+    "explicacion": "Los Hubs son dispositivos de capa física (Nivel 1) y carecen de inteligencia o dirección IP."
   },
   {
     "id": 87,
     "texto": "PCM es una modulación de código de pulsos.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Correcto. Es el método estándar para digitalizar señales de voz analógicas."
   },
   {
     "id": 88,
     "texto": "Gigabit Ethernet es a 1000 Mbps.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Es la especificación de velocidad del estándar IEEE 802.3ab."
   },
   {
     "id": 89,
     "texto": "Fast Ethernet es a 100 Mbps.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Es la especificación de velocidad del estándar IEEE 802.3u."
   },
   {
     "id": 90,
     "texto": "Una red a 1000Mbps siempre es mejor que a 100Mbps.",
     "respuesta": false,
-    "explicacion": "Falso según el profesor."
+    "explicacion": "La velocidad no lo es todo; una red de 100Mbps con baja latencia puede ser mejor para ciertas aplicaciones que una de 1000Mbps saturada."
   },
   {
     "id": 91,
     "texto": "Es posible utilizar TCP/IP en comunicaciones por satélite.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Aunque la latencia es alta, TCP/IP funciona perfectamente mediante ajustes en la ventana de recepción."
   },
   {
     "id": 92,
     "texto": "Las direcciones lógicas dependen de las físicas.",
     "respuesta": false,
-    "explicacion": "Falso. Son independientes."
+    "explicacion": "Las direcciones IP (lógicas) se asignan por software y son independientes de la dirección MAC (física) del hardware."
   },
   {
     "id": 93,
     "texto": "ATM permite enlaces por debajo de 2 Mbps.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "ATM es muy flexible y puede operar sobre enlaces de baja velocidad como T1 o E1."
   },
   {
     "id": 94,
     "texto": "No se puede encapsular ATM sobre SDH.",
     "respuesta": false,
-    "explicacion": "Falso. Sí se puede."
+    "explicacion": "Es una práctica estándar en las redes troncales de telecomunicaciones encapsular celdas ATM en tramas SDH."
   },
   {
     "id": 95,
     "texto": "Un router trabaja más rápido que un bridge.",
     "respuesta": false,
-    "explicacion": "Falso según test."
+    "explicacion": "Los routers añaden latencia al tener que desencapsular y analizar las cabeceras de red (Nivel 3)."
   },
   {
     "id": 96,
     "texto": "Hotswap significa soportar altas temperaturas.",
     "respuesta": false,
-    "explicacion": "Falso. Significa cambio en caliente."
+    "explicacion": "Significa 'intercambio en caliente': la capacidad de sustituir componentes sin apagar el equipo."
   },
   {
     "id": 97,
     "texto": "Una MAN no puede ser parte de una WAN.",
     "respuesta": false,
-    "explicacion": "Falso."
+    "explicacion": "Las redes metropolitanas suelen ser la infraestructura que alimenta o se conecta a una WAN nacional."
   },
   {
     "id": 98,
     "texto": "El nivel de transporte no controla errores.",
     "respuesta": false,
-    "explicacion": "Falso."
+    "explicacion": "TCP es el ejemplo claro de un protocolo de transporte que garantiza la entrega sin errores."
   },
   {
     "id": 99,
     "texto": "Ethernet permite topología en estrella.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Es la topología más común de Ethernet desde la llegada del par trenzado (10Base-T)."
   },
   {
     "id": 100,
     "texto": "ATM es un protocolo exclusivo de nivel 3.",
     "respuesta": false,
-    "explicacion": "Falso."
+    "explicacion": "ATM es un protocolo de nivel 2 que ofrece servicios que emulan funciones de nivel 3."
   },
   {
     "id": 101,
     "texto": "ATM segmenta y transmite datos en forma de celdas.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Utiliza celdas fijas para optimizar la conmutación por hardware y minimizar el 'jitter'."
   },
   {
     "id": 102,
     "texto": "GPON soporta velocidades más altas compartiendo ancho de banda.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "GPON puede ofrecer hasta 2.5 Gbps de descarga repartidos entre los usuarios de la rama óptica."
   },
   {
     "id": 103,
     "texto": "En FTTH se utiliza solo una fibra para bidireccional.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Mediante la tecnología BiDi (Bi-Directional) se usan dos colores de luz distintos en una sola fibra."
   },
   {
     "id": 104,
     "texto": "SDH es de multiplexación y transmisión sincronizada.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Utiliza tramas temporales estrictas sincronizadas por un reloj maestro de red."
   },
   {
     "id": 105,
     "texto": "MPLS permite migración gradual desde ATM.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "MPLS puede convivir con ATM y encapsularlo, facilitando la transición tecnológica en las operadoras."
   },
   {
     "id": 106,
     "texto": "SDH tiene velocidades STM-1, STM-4.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Son los niveles básicos de la jerarquía digital síncrona (155 y 622 Mbps)."
   },
   {
     "id": 107,
     "texto": "El nivel de enlace detecta y corrige errores.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Es una de sus misiones críticas para asegurar que el nivel de red reciba datos limpios."
   },
   {
     "id": 108,
     "texto": "El nivel de enlace gestiona flujo entre nodos adyacentes.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Asegura que el emisor no desborde la capacidad de proceso del nodo que está justo al otro lado del cable."
   },
   {
     "id": 109,
     "texto": "En diseño se prioriza simplicidad y escalabilidad.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Son los dos pilares para una red mantenible y que no quede obsoleta rápidamente."
   },
   {
     "id": 110,
     "texto": "La arquitectura de tres niveles permite expandir niveles independientemente.",
     "respuesta": true,
-    "explicacion": "Verdadero."
+    "explicacion": "Se puede mejorar el Core sin tener que cambiar los switches de Acceso de todas las plantas de un edificio."
   }
 ]
