@@ -1,0 +1,120 @@
+{
+  "id": "examen-3",
+  "nombre": "Test Oficial 3",
+  "apartados": [
+    {
+      "id": "I",
+      "titulo": "I – TECNOLOGIAS DE ACCESO - En la tecnología FTTH (Fiber to the Home):",
+      "subpreguntas": [
+        { "texto": "Se utilizan dos fibras ópticas", "respuesta": false, "explicacion": "Falso. Generalmente se usa una sola fibra con multiplexación WDM." },
+        { "texto": "Sólo se utiliza una fibra óptica pero se logra enviar y transmitir datos de manera bidireccional", "respuesta": true, "explicacion": "Verdadero. Se usan distintas longitudes de onda para subida y bajada." },
+        { "texto": "Emplea la técnica WDM junto con ATM.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Emplea la técnica WDM junto con SDH.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Emplea componentes ópticos especiales en los extremos de la fibra, conocidos como multiplexores y desmultiplexores.", "respuesta": true, "explicacion": "Verdadero. Necesarios para separar las señales de luz." }
+      ]
+    },
+    {
+      "id": "II",
+      "titulo": "II – TECNOLOGIAS DE ACCESO - Diferencias entre FTTH y GPON:",
+      "subpreguntas": [
+        { "texto": "En FTTH, la fibra óptica se extiende hasta cada hogar o negocio (topología punto a punto).", "respuesta": true, "explicacion": "Verdadero. La fibra llega hasta la ONT del usuario." },
+        { "texto": "FTTH emplea el mismo rango de frecuencuas que ADSL..", "respuesta": false, "explicacion": "Falso. ADSL usa cobre y frecuencias eléctricas; FTTH usa luz." },
+        { "texto": "GPON logra una mayor eficiencia en el uso de la fibra al compartir ancho de banda mediante división de tiempo y multiplexación.", "respuesta": true, "explicacion": "Verdadero. GPON es una red compartida (P2MP)." },
+        { "texto": "GPON puede soportar velocidades más altas, ya que utiliza técnicas de multiplexación y división de tiempo.", "respuesta": true, "explicacion": "Verdadero. Marcado en negrita en el examen." },
+        { "texto": "GPON es una tecnología específica utilizada en la implementación de redes FTTH.", "respuesta": true, "explicacion": "Verdadero. Es el estándar de nivel 2 para FTTH." }
+      ]
+    },
+    {
+      "id": "III",
+      "titulo": "III – TECNOLOGIAS DE TRANSPORTE - En relación a ATM podemos afirmar:",
+      "subpreguntas": [
+        { "texto": "ATM no se puede integrar con redes Ethernet..", "respuesta": false, "explicacion": "Falso. Se puede mediante capas de adaptación." },
+        { "texto": "ATM emplea conmutación de circuitos y de paquetes de forma selectiva.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "ATM emplea conmutación de circuitos sobre SONET.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "ATM puede transportar datagramas.", "respuesta": true, "explicacion": "Verdadero. Puede encapsular tráfico IP." },
+        { "texto": "ATM es una tecnología que segmenta y transmite datos en forma de celdas a través de una red.", "respuesta": true, "explicacion": "Verdadero. Celdas de 53 bytes." }
+      ]
+    },
+    {
+      "id": "IV",
+      "titulo": "IV – TECNOLOGIAS DE TRANSPORTE - En relación a la tecnología SDH:",
+      "subpreguntas": [
+        { "texto": "SDH es una tecnología de conmutación de circuitos y paquetes utilizada en redes WAN.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "SDH comprime los datos para facilitar su almacenamiento.", "respuesta": false, "explicacion": "Falso. Transporta, no comprime." },
+        { "texto": "SDH es una tecnología de multiplexación y transmisión sincronizada por fibra óptica.", "respuesta": true, "explicacion": "Verdadero. Synchronous Digital Hierarchy." },
+        { "texto": "SDH emplea tecnología de encriptación.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "SDH es una tecnología de enrutamiento dinámico.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "V",
+      "titulo": "V – TECNOLOGIAS INALAMBRICAS - La tecnología WIFI 6 (802.11ax):",
+      "subpreguntas": [
+        { "texto": "Surge como alternativa a 5G.", "respuesta": false, "explicacion": "Falso. Son complementarias." },
+        { "texto": "Permite llevar paquetes SDH.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Utiliza una frecuencia de banda de 2.4 GHz exclusivamente.", "respuesta": false, "explicacion": "Falso. Es de doble o triple banda (2.4, 5 y 6 GHz)." },
+        { "texto": "Proporciona una mayor eficiencia energética que versiones anteriores.", "respuesta": true, "explicacion": "Verdadero. Gracias a funciones como Target Wake Time (TWT)." },
+        { "texto": "Permite una mayor cobertura que WiMAX.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "VI",
+      "titulo": "VI – TECNOLOGÍAS RELACIONADAS - Entre ATM y MPLS:",
+      "subpreguntas": [
+        { "texto": "Inicialmente, ATM fue adoptado como una tecnología eficiente para el transporte de tráfico.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "MPLS se desarrolló como una tecnología de enrutamiento basada en etiquetas con mayor flexibilidad.", "respuesta": true, "explicacion": "Verdadero. Label Switching." },
+        { "texto": "Muchas redes que utilizaban inicialmente ATM migraron hacia MPLS.", "respuesta": true, "explicacion": "Verdadero. MPLS es más eficiente para tráfico IP." },
+        { "texto": "Los paquetes ATM se pueden encapsular y transmitir utilizando MPLS como transporte.", "respuesta": true, "explicacion": "Verdadero. Mediante pseudowires o tunneling." },
+        { "texto": "MPLS puede ofrecer compatibilidad con ATM y permitir migración gradual.", "respuesta": true, "explicacion": "Verdadero según el examen oficial." }
+      ]
+    },
+    {
+      "id": "VII",
+      "titulo": "VII – TECNOLOGÍAS RELACIONADAS - Diferencias ATM y SDH:",
+      "subpreguntas": [
+        { "texto": "ATM es conmutación de paquetes (celdas), SDH es multiplexación sincronizada.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "ATM ofrece velocidades de transmisión variables y se adapta a necesidades de ancho de banda.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "SDH ofrece velocidades de transmisión síncronas y predefinidas (STM-1, etc).", "respuesta": true, "explicacion": "Verdadero. Jerarquía síncrona fija." },
+        { "texto": "En ATM, no hay una jerarquía fija, puede adaptarse a requerimientos de ancho de banda.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "SDH puede usarse como transporte principal y ATM para la conmutación (enfoque híbrido).", "respuesta": true, "explicacion": "Verdadero según el examen oficial." }
+      ]
+    },
+    {
+      "id": "VIII",
+      "titulo": "VIII – MODELO DE OSI - Funciones del nivel de enlace:",
+      "subpreguntas": [
+        { "texto": "Establecer y finalizar conexiones de transporte.", "respuesta": false, "explicacion": "Falso. Eso es nivel de transporte." },
+        { "texto": "Realizar el enrutamiento fijo de datagramas.", "respuesta": false, "explicacion": "Falso. Eso es nivel de red." },
+        { "texto": "Detectar y corregir errores en la transmisión de datos.", "respuesta": true, "explicacion": "Verdadero. Mediante CRC y ACKs." },
+        { "texto": "Proporcionar servicios al nivel 4 y superiores.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Definir el formato de los datagramas.", "respuesta": false, "explicacion": "Falso. Enlace define tramas, no datagramas." },
+        { "texto": "Gestionar el flujo de datos entre nodos adyacentes en la red.", "respuesta": true, "explicacion": "Verdadero. Control de flujo punto a punto." },
+        { "texto": "Establecer la seguridad de la comunicación.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "XI",
+      "titulo": "XI – DISEÑO DE REDES - En un diseño de red:",
+      "subpreguntas": [
+        { "texto": "Se ha de utilizar un único proveedor de equipos.", "respuesta": false, "explicacion": "Falso. Se busca interoperabilidad." },
+        { "texto": "Se ha de minimizar la redundancia de enlaces.", "respuesta": false, "explicacion": "Falso. La redundancia es buena para la disponibilidad." },
+        { "texto": "Se ha de priorizar la simplicidad y la escalabilidad.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "La topología lógica debe coincidir con la física.", "respuesta": false, "explicacion": "Falso. Pueden ser distintas (ej. estrella física, anillo lógico)." },
+        { "texto": "Se ha de analizar el tráfico previamente.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "Se deben considerar los requisitos de ancho de banda.", "respuesta": true, "explicacion": "Verdadero." }
+      ]
+    },
+    {
+      "id": "X",
+      "titulo": "X – DISEÑO DE REDES - Ventajas arquitectura de acceso, distribución y core:",
+      "subpreguntas": [
+        { "texto": "Escalabilidad: Cada nivel puede expandirse independientemente.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "Seguridad: Se podrían aplicar políticas específicas por niveles.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "Rendimiento optimizado: La separación permite gestión eficiente del tráfico.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "Flexibilidad: Se adapta mejor a diferentes necesidades y cambios.", "respuesta": true, "explicacion": "Verdadero." },
+        { "texto": "Gestión: La segmentación facilita la administración.", "respuesta": true, "explicacion": "Verdadero según el examen oficial." },
+        { "texto": "Interoperabilidad: Para la futura integración de los servicios.", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    }
+  ]
+}

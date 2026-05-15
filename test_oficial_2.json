@@ -1,0 +1,109 @@
+{
+  "id": "examen-2",
+  "nombre": "Test Oficial 2",
+  "apartados": [
+    {
+      "id": "A",
+      "titulo": "Apartado A",
+      "subpreguntas": [
+        { "texto": "Los circuitos virtuales no utilizan siempre una vía de transmisión dedicada.", "respuesta": true, "explicacion": "Verdadero. Aunque la ruta es fija, el medio físico se comparte mediante multiplexación." },
+        { "texto": "En la conmutación de paquetes los nodos a veces realizan conversión de velocidad.", "respuesta": true, "explicacion": "Verdadero. Los nodos almacenan y reenvían (Store and Forward) adaptándose a los enlaces." },
+        { "texto": "Se utilizan números de secuencia en el modelo de datagrama.", "respuesta": true, "explicacion": "Marcado como verdadero en este test oficial." },
+        { "texto": "El costo en la conmutación se mide en función del tiempo de conexión.", "respuesta": false, "explicacion": "Normalmente es por volumen de tráfico." },
+        { "texto": "El costo en la conmutación se mide en función del tráfico.", "respuesta": false, "explicacion": "No marcado en negrita en este bloque." },
+        { "texto": "Seguridad e interoperabilidad en redes están relacionadas de forma inversa.", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    },
+    {
+      "id": "B",
+      "titulo": "Apartado B",
+      "subpreguntas": [
+        { "texto": "Las redes ATM tienen una limitación de 1000 Km. de distancia debido al protocolo que utilizan.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Las redes SDH tienen una limitación de 200 km. de distancia debido al protocolo que utilizan.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "El tamaño mínimo de paquete en redes ATM es de 48 bytes.", "respuesta": false, "explicacion": "La carga útil es 48, pero la celda es de 53." },
+        { "texto": "Las redes tipo 802.3 permiten topología en estrella.", "respuesta": true, "explicacion": "Verdadero. Es la topología habitual de Ethernet con switches." },
+        { "texto": "Una red a 155 Mbps conseguirá siempre mejores prestaciones que otra a 100Mbps.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "C",
+      "titulo": "Apartado C",
+      "subpreguntas": [
+        { "texto": "Las transmisiones sobre redes FDDI son más rápidas que en las redes ATM.", "respuesta": false, "explicacion": "Falso (FDDI es 100Mbps, ATM puede ser mucho más)." },
+        { "texto": "JDS utiliza conmutación de paquetes con circuito virtual permanente.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "QAM es un tipo de modulación.", "respuesta": true, "explicacion": "Verdadero. Quadrature Amplitude Modulation." },
+        { "texto": "PCM es un tipo de modulación.", "respuesta": true, "explicacion": "Verdadero. Pulse Code Modulation." },
+        { "texto": "MCM es un tipo de modulación.", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    },
+    {
+      "id": "D",
+      "titulo": "Apartado D",
+      "subpreguntas": [
+        { "texto": "Es posible utilizar TCP/IP sobre ATM.", "respuesta": true, "explicacion": "Verdadero mediante capas de adaptación (AAL5)." },
+        { "texto": "Es posible utilizar TCP/IP en comunicaciones 802.11.", "respuesta": true, "explicacion": "Verdadero. Es el estándar de las redes WiFi." },
+        { "texto": "Un dispositivo de internetworking que tenga 'N' direcciones físicas debe tener 'N' direcciones lógicas.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Las direcciones MAC de una red dependen de las direcciones físicas.", "respuesta": false, "explicacion": "No marcado en negrita." }
+      ]
+    },
+    {
+      "id": "E",
+      "titulo": "Apartado E",
+      "subpreguntas": [
+        { "texto": "Los LAN switch son más rápidos que los conmutadores ATM.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "RDSI/Banda Estrecha utiliza conmutación de paquetes con circuito virtual permanente.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "Un mismo router puede soportar hasta 2 protocolos de red.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "Las redes ATM permiten topología en estrella.", "respuesta": true, "explicacion": "Verdadero. ATM usa conmutadores centrales configurando estrellas." },
+        { "texto": "Las redes Gigabit Ethernet pueden transmitir video multicast.", "respuesta": true, "explicacion": "Verdadero. Soportan protocolos de gestión de grupo." }
+      ]
+    },
+    {
+      "id": "F",
+      "titulo": "Apartado F",
+      "subpreguntas": [
+        { "texto": "No todas las redes disponen de nivel de core.", "respuesta": true, "explicacion": "Verdadero. Las redes pequeñas pueden ser planas." },
+        { "texto": "No todas las redes disponen de nivel de sesión.", "respuesta": true, "explicacion": "Verdadero. Muchos protocolos saltan directamente de transporte a aplicación." },
+        { "texto": "La carga de una red no depende del método de acceso empleado.", "respuesta": true, "explicacion": "Marcado como verdadero en este test oficial (aunque parezca contraintuitivo)." },
+        { "texto": "Se debe diseñar antes con escalabilidad que con fiabilidad.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "G",
+      "titulo": "Apartado G",
+      "subpreguntas": [
+        { "texto": "Frame Relay incorpora hasta 4 canales de 64 Kbps.", "respuesta": false, "explicacion": "Falso." },
+        { "texto": "Es posible multiplexar la comunicación a nivel de sesión.", "respuesta": true, "explicacion": "Verdadero según la solución oficial." },
+        { "texto": "El nivel 4 no ha de estar siempre presente en una comunicación.", "respuesta": true, "explicacion": "Verdadero. Por ejemplo, protocolos de gestión directa L2 o L3." },
+        { "texto": "La velocidad en baudios nunca podrá ser 1/4 de la velocidad de transmisión serie.", "respuesta": false, "explicacion": "Falso." }
+      ]
+    },
+    {
+      "id": "H",
+      "titulo": "Apartado H",
+      "subpreguntas": [
+        { "texto": "El overhead de una red depende del protocolo de acceso al medio empleado.", "respuesta": false, "explicacion": "No marcado en negrita." },
+        { "texto": "IP v4 es un protocolo con QoS.", "respuesta": false, "explicacion": "Falso. IPv4 es best-effort." },
+        { "texto": "La transferencia entre ordenadores de una red no depende de la topología física de la misma.", "respuesta": true, "explicacion": "Verdadero. La topología lógica y los protocolos permiten la transferencia independientemente de la forma física." }
+      ]
+    },
+    {
+      "id": "I",
+      "titulo": "Apartado I",
+      "subpreguntas": [
+        { "texto": "Es posible realizar broadcast en redes 802.4.", "respuesta": true, "explicacion": "Verdadero. Token Bus permite difusión." },
+        { "texto": "Para una red SDH los tiempos de espera medios son bajos en condiciones de baja carga.", "respuesta": true, "explicacion": "Verdadero según la solución oficial." },
+        { "texto": "Es posible obtener concurrencia en redes tipo JDS.", "respuesta": true, "explicacion": "Verdadero según la solución oficial." },
+        { "texto": "Es posible obtener concurrencia en una red 802.3.", "respuesta": true, "explicacion": "Verdadero mediante el uso de switches." }
+      ]
+    },
+    {
+      "id": "J",
+      "titulo": "Apartado J",
+      "subpreguntas": [
+        { "texto": "La telefonía IP no siempre es rentable para la organización que la incorpore.", "respuesta": true, "explicacion": "Verdadero. Depende de la infraestructura previa y costes de mantenimiento." },
+        { "texto": "Es posible combinar telefonía IP con voz convencional dentro de una misma corporación.", "respuesta": true, "explicacion": "Verdadero. Mediante gateways de voz (VGW)." },
+        { "texto": "Un bridge trabaja de forma más eficiente que un router.", "respuesta": false, "explicacion": "No marcado en negrita en este bloque." }
+      ]
+    }
+  ]
+}
