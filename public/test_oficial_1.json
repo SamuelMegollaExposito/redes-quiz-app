@@ -106,7 +106,7 @@
       "titulo": "Apartado M",
       "subpreguntas": [
         { "texto": "Una red a 1000Mbps conseguirá siempre mejores prestaciones que otra a 100Mbps.", "respuesta": false, "explicacion": "Falso." },
-        { "texto": "No se tarda lo mismo en transmitir un fichero de 1Kbyte por una línea de 128Kbps que enviar uno de 500 bits por una de 64Kbps.", "respuesta": true, "explicacion": "Marcado como verdadero por cálculo de tiempos." },
+        { "texto": "No se tarda lo mismo en transmitir un fichero de 1Kbyte por una línea de 128Kbps que enviar uno de 500 bits por una de 64Kbps.", "respuesta": false, "explicacion": "Es exactamente la mitad del uno al otro" },
         { "texto": "La velocidad en baudios nunca podrá ser 1/3 de la velocidad de transmisión serie.", "respuesta": false, "explicacion": "Depende de la modulación." },
         { "texto": "No se puede emplear cable coaxial para transmitir en banda base.", "respuesta": false, "explicacion": "Ethernet original lo hacía." }
       ]

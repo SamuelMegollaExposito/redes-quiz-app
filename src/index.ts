@@ -169,11 +169,11 @@ function renderPreguntaSuelta() {
 
     if (esCorrecta) {
         card?.classList.add('ring-4', 'ring-green-400', 'bg-green-50');
-        fStatus!.innerHTML = "✅ ¡CORRECTO!";
+        fStatus!.innerHTML = "¡CORRECTO EPSTEIN!";
         fStatus!.className = "font-black text-lg mb-2 text-green-700";
     } else {
         card?.classList.add('ring-4', 'ring-red-400', 'bg-red-50');
-        fStatus!.innerHTML = "❌ FALLASTE";
+        fStatus!.innerHTML = "FALLASTE";
         fStatus!.className = "font-black text-lg mb-2 text-red-700";
     }
     fText!.innerHTML = `<strong>Respuesta correcta: ${p.respuesta ? 'Verdadero' : 'Falso'}.</strong><br>${p.explicacion}`;
@@ -270,7 +270,7 @@ function verificarBloqueActual() {
     if (todoCorrecto) aciertosGlobales++;
 
     const btn = document.getElementById('btn-verificar') as HTMLButtonElement;
-    btn.innerHTML = todoCorrecto ? "✨ ¡APARTADO CORRECTO! CONTINUAR" : "❌ APARTADO FALLIDO - CONTINUAR";
+    btn.innerHTML = todoCorrecto ? "¡APARTADO CORRECTO! CONTINUAR" : "❌ APARTADO FALLIDO - CONTINUAR";
     btn.className = `w-full mt-10 py-4 rounded-xl font-black text-white shadow-xl ${todoCorrecto ? 'bg-green-600' : 'bg-red-600'}`;
     
     btn.onclick = () => {
